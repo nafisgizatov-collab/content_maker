@@ -20,6 +20,8 @@
 
 [soyuzmultfilm-palette](.agents/skills/soyuzmultfilm-palette/SKILL.md) задаёт визуальный стиль серии: палитры героя и фона, подсказки для промптов, цветокоррекцию и титры в Remotion.
 
+[reverse-perspective-animation](.agents/skills/reverse-perspective-animation/SKILL.md) описывает, как раскрывать пространство рисованного фона и проверять, что герой естественно взаимодействует с ним.
+
 [higgsfield-reels-orchestrator](.agents/skills/higgsfield-reels-orchestrator/SKILL.md) описывает раскадровку, подготовку опорных кадров и передачу проверенных клипов в Remotion. Используем его для редких согласованных облачных планов.
 
 На iMac подтяните `main`, откройте локальный проект в Codex и попросите: «Используй `$remotion-reels-workflow` и `$soyuzmultfilm-palette`. Возьми один план из раскадровки и собери пятисекундную пробу, где герой совершает видимое действие».
