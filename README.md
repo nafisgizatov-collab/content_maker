@@ -17,6 +17,10 @@
 - [Звуковой фон и эффекты в Remotion](docs/sound-design.md)
 - [Как создать отдельный Instagram для сериала](docs/instagram-account.md)
 
+## Навыки для роликов в Codex
+
+[nostalgic-reels-story](.agents/skills/nostalgic-reels-story/SKILL.md) подбирает материал из библиотеки по запросам «посоветуй сценарий для ролика» и «посоветуй идею для рилз». Подходит для самостоятельных видео в Higgsfield и для рисованных сцен. Генерация по этим фразам не запускается.
+
 ## Скиллы анимации в Codex
 
 [remotion-reels-workflow](.agents/skills/remotion-reels-workflow/SKILL.md) помогает собрать рисованную сцену в Remotion по приёмам классической анимации. Сначала проверяем действие в аниматике, затем закрепляем вид героя, задаём ключевые позы, тайминг и промежуточные фазы. Движение проверяем покадрово в одной композиции с двумя режимами предпросмотра, «с фоном» и «без фона». [Приёмы рисованной анимации](.agents/skills/remotion-reels-workflow/references/classical-animation.md)
