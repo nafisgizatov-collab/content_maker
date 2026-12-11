@@ -12,6 +12,7 @@
 - [Обзор фабрик контента для Instagram на GitHub](docs/github-research.md)
 - [Как собирать сводки трендов для Reels](docs/trend-research.md)
 - [Источники детской ностальгии для Reels](docs/nostalgic-reels-sources.md)
+- [Ностальгия по 90-м: двор, вещи, музыка и события](docs/nostalgia-90s.md)
 - [Библиотека ностальгических сюжетов канала](docs/nostalgic-story-library.md) — для отдельных видео в Higgsfield и рисованных сцен
 - [Голос рассказчика и пробная озвучка](docs/voiceover.md)
 - [Звуковой фон и эффекты в Remotion](docs/sound-design.md)
