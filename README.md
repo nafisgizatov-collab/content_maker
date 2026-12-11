@@ -11,6 +11,7 @@
 - [Инструменты и процесс выпуска](docs/workflow.md)
 - [Обзор фабрик контента для Instagram на GitHub](docs/github-research.md)
 - [Как собирать сводки трендов для Reels](docs/trend-research.md)
+- [Источники детской ностальгии для Reels](docs/nostalgic-reels-sources.md)
 - [Голос рассказчика и пробная озвучка](docs/voiceover.md)
 - [Звуковой фон и эффекты в Remotion](docs/sound-design.md)
 - [Как создать отдельный Instagram для сериала](docs/instagram-account.md)
