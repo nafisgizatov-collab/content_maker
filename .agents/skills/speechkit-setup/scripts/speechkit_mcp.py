@@ -9,6 +9,31 @@ URL = "https://tts.api.cloud.yandex.net/tts/v3/utteranceSynthesis"
 HOME = (Path(os.environ["LOCALAPPDATA"]) if os.name == "nt" and os.getenv("LOCALAPPDATA")
         else Path.home() / ".config") / "speechkit-codex"
 KEYFILE = HOME / "api-key"
+WIN_KEYFILE = HOME / "key.dpapi"
+
+def windows_credential(value, *, protect):
+    """Match the existing ConvertFrom-SecureString store. Use anonymous pipes only."""
+    shell = Path(os.environ["SystemRoot"]) / "System32/WindowsPowerShell/v1.0/powershell.exe"
+    code = """
+    $ErrorActionPreference = 'Stop'
+    [Console]::InputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+    $v = [Console]::In.ReadToEnd()
+    """
+    if protect:
+        code += "[Console]::Write((ConvertTo-SecureString -String $v -AsPlainText -Force | ConvertFrom-SecureString))"
+    else:
+        code += "[Console]::Write([Net.NetworkCredential]::new('', (ConvertTo-SecureString -String $v)).Password)"
+    try:
+        proc = subprocess.run([str(shell), "-NoProfile", "-NonInteractive", "-Command", code],
+                              input=value.encode(), stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                              env={**os.environ, "PSModulePath": str(shell.parent / "Modules")},
+                              creationflags=subprocess.CREATE_NO_WINDOW, timeout=15)
+        if proc.returncode == 0 and proc.stdout.strip():
+            return proc.stdout.decode("utf-8-sig").strip()
+    except (OSError, UnicodeError, subprocess.TimeoutExpired):
+        pass
+    raise ValueError("Хранилище SpeechKit недоступно. Проверьте профиль Windows.")
+
 VOICES = ("filipp", "ermil")
 PHRASE = "Привет, я из Яндекса!"
 TOOL = {"name":"synthesize","description":"Synthesize a short Russian utterance via Yandex SpeechKit v3 (general). A new phrase/voice costs one request; repeats use cache. Returns local WAV path and duration.",
@@ -33,7 +58,13 @@ def save_key(secret):
     secret = secret.strip()
     if not secret or any(ch.isspace() for ch in secret):
         sys.exit("Ключ не сохранён: пустой или содержит пробелы.")
-    atomic(KEYFILE, secret.encode())
+    if os.name == "nt":
+        encrypted = windows_credential(secret, protect=True)
+        if windows_credential(encrypted, protect=False) != secret:
+            sys.exit("Не удалось проверить сохранение ключа.")
+        atomic(WIN_KEYFILE, encrypted.encode())
+    else:
+        atomic(KEYFILE, secret.encode())
     print("Ключ сохранён локально, вне проекта.")
 
 def prompt_key_macos():
@@ -54,6 +85,8 @@ def prompt_key_macos():
 
 def key():
     value = os.getenv("SPEECHKIT_API_KEY", "").strip()
+    if not value and os.name == "nt" and WIN_KEYFILE.is_file():
+        value = windows_credential(WIN_KEYFILE.read_text(encoding="utf-8-sig").strip(), protect=False)
     if not value and KEYFILE.is_file():
         value = KEYFILE.read_text().strip()
     if not value:
@@ -149,8 +182,11 @@ if __name__ == "__main__":
     elif sys.argv[1:] == ["--prompt-key"]:
         prompt_key_macos()
     elif sys.argv[1:] == ["--check-key"]:
-        present = bool(os.getenv("SPEECHKIT_API_KEY", "").strip()) or KEYFILE.is_file()
-        print("Ключ доступен." if present else "Ключ не настроен.")
+        try:
+            present = bool(key())
+        except (OSError, ValueError):
+            present = False
+        print("Ключ доступен." if present else "Ключ недоступен.")
         sys.exit(0 if present else 1)
     elif sys.argv[1:] == ["--test"]:
         try:
