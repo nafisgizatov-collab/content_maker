@@ -11,13 +11,14 @@
 <div class="night pair"><div><img id="room" src="@asset:room" alt="Чердак и одеяло"><img class="hide" id="still" src="@asset:still" alt="Подруги со светом фонариков"></div><div><div class="eyebrow">Разбор · DA-01</div><h3>Откуда свет?</h3><div class="tabs" id="light"></div><p id="lightText"></p><small>Палитра выше задаёт местный цвет. В полночь розовая ткань уходит в кирпичную тень. Для дневной сцены заново выбираем источник света.</small></div></div></section>
 <section id="motion"><div class="eyebrow">03 &nbsp; / &nbsp; Пилот · 26 секунд · 30 кадров/с</div><h2>«Не моя рука»</h2><div class="pair"><video id="film" class="phone" controls playsinline preload="metadata" src="@asset:movie"></video><div><p>Нажмите на момент, чтобы остановиться на нужном кадре. Запустите видео со звуком, чтобы услышать паузы.</p><div class="cues" id="cues"></div><div id="cue"></div><details class="flow"><summary>Как собирать движение</summary><p>Сначала проба на пять секунд. Проверьте силуэт без фона. Поворот идёт от шеи, волосы и заколка следуют за головой. Жест проходит через плечо, локоть, запястье и пальцы. Отдельно проверьте хват и контакт с тканью.</p></details><details class="flow"><summary>Как собирать звук</summary><p>Речь, фон, предметы и смех держим раздельно. В пилоте у рассказчицы голос marina, режим whisper, включая «Хвать!». Одеяло шуршит, подушечки лап касаются пола глухо. Вдох перед смехом виден по плечам.</p></details></div></div></section>
 <section id="poster"><div class="eyebrow">04 &nbsp; / &nbsp; Обложка Reels</div><h2>Показываем загадку</h2><div class="pair"><div class="phone"><canvas id="art" width="1080" height="1920" aria-label="Предпросмотр обложки"></canvas></div><div><div id="mode" class="tabs"></div><div class="tabs" id="ratios"></div><label><input id="guide" type="checkbox"> Показать рабочие поля</label>
-<div id="editor" class="hide"><label>Кадр без надписей <input type="file" id="upload" accept="image/png,image/jpeg,image/webp"></label><label>Заголовок · до двух строк<textarea id="words" rows="2" maxlength="60">НЕ МОЯ
-РУКА</textarea></label><label>Высота заголовка <input type="range" min="28" max="69" value="60" id="height"></label><small>PT Serif или Georgia · кегль до 138 px. Это наборный шаблон. В пилоте буквы нарисованы вручную.</small></div>
+<div id="editor" class="hide"><label>Кадр без надписей <input type="file" id="upload" accept="image/png,image/jpeg,image/webp"></label><label>Заголовок · до двух строк<textarea id="words" rows="2" maxlength="60">Не моя
+рука</textarea></label><small>Белая подпись ai.cherdak сверху и объёмное золотистое название снизу добавляются автоматически.</small></div>
 <p id="info">Взгляд и фонарики ведут к одеялу. Разгадка остаётся за кадром. Лица и название видны в центре.</p><button class="on" id="save">Скачать PNG · 1080 × 1920</button><small id="notice" role="status"></small>
 </div></div></section>
 <section id="qa"><div class="eyebrow">05 &nbsp; / &nbsp; Перед публикацией</div><h2>Последний просмотр</h2><div class="rule"><div><h3>Голос канала</h3><blockquote>Лето 2004-го. Дача. Полночь. И тут одеяло зашевелилось…<br><br>— Это ты?<br><br>А вы в детстве какую страшилку рассказывали шёпотом? 🔦<br><br>«Не моя рука»</blockquote><p>Одна примета времени, ощущение и короткая реплика. В конце можно спросить зрителя, что он помнит. Пишем без имён и подписи канала. Личные детали сверяем с автором.</p><a href="https://www.instagram.com/reel/Dg18WnohWRb/">Открыть пилот в Instagram ↗</a></div><div class="paper"><div class="eyebrow" id="count"></div><div id="list"></div><button id="reset">Начать заново</button><small>Отметки действуют до закрытия страницы.</small></div></div></section><footer class="stamp">ai.cherdak &nbsp; · &nbsp; Альбом серии &nbsp; / &nbsp; Декабрь 2026 &nbsp; · &nbsp; Версия для обсуждения</footer></main>
 <img hidden style="display:none" id="posterImg" alt="" src="@asset:cover">
 <script>
+/*COVER*/
 const T=/*TOKENS*/null,$=id=>document.getElementById(id);
 function tabs(id,names,select){const el=$(id);names.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>{[...el.children].forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});select(i)};el.append(b)});el.firstChild.click()}
 const bio=[
@@ -38,28 +39,21 @@ function paint(){
  const z=Math.max(W/im.naturalWidth,H/im.naturalHeight),w=im.naturalWidth*z,h=im.naturalHeight*z;g.drawImage(im,(W-w)/2,(H-h)/2,w,h);
  $('notice').textContent='';
  if(edit){
- const lines=$('words').value.trim().split(/\n/).map(x=>x.trim()).filter(Boolean);
- let size=T.title.fontSize;g.letterSpacing=T.title.letterSpacing;
- function font(){g.font='bold '+size+'px '+T.title.fontFamily}
- font();while(size>38&&lines.some(s=>g.measureText(s).width>W-2*T.safe.left-28)){size--;font()}
- const ok=lines.length>0&&lines.length<=T.title.maxLines&&size>=64;
+ const ok=drawCover(g,T,$('words').value);
  $('save').disabled=!ok;if(!ok)$('notice').textContent='Сократите название до одной или двух коротких строк.';
- const y=H*Number($('height').value)/100;
- g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=12;
- lines.slice(0,2).forEach((s,i)=>{let t=y+(i-(lines.length-1)/2)*size*T.title.lineHeight;g.fillStyle='#28170e';g.strokeStyle='#28170e';g.strokeText(s,W/2,t+8);g.fillText(s,W/2,t+8);g.fillStyle='#ffdc94';g.fillText(s,W/2,t)});
  }else $('save').disabled=false;
  out.height=ratio;let ctx=out.getContext('2d'),offset=(H-ratio)/2;ctx.drawImage(raw,0,-offset);
  if($('guide').checked){ctx.translate(0,-offset);let {top,bottom,left,right}=T.safe;ctx.fillStyle='#13203775';ctx.fillRect(0,0,W,top);ctx.fillRect(0,H-bottom,W,bottom);ctx.strokeStyle='white';ctx.lineWidth=4;ctx.setLineDash([14,12]);ctx.strokeRect(left,top,W-left-right,H-top-bottom)}
 }
 $('save').onclick=()=>{const a=document.createElement('a');a.href=raw.toDataURL();a.download='cherdak-cover.png';a.click()};
 $('upload').onchange=async e=>{const f=e.target.files[0];if(!f)return;let im=new Image();im.src=URL.createObjectURL(f);try{await im.decode();custom=im;paint()}catch{$('notice').textContent='Файл не открылся. Выберите JPG или PNG.'}finally{URL.revokeObjectURL(im.src)}};
-for(let id of ['guide','height','words'])$(id).oninput=paint;
+for(let id of ['guide','words'])$(id).oninput=paint;
 let tasks=['В речи, титрах, обложке и подписи нет имён. Профиль — @ai.cherdak.','Сверили героев с листом поз.','Фон отделён. Волосы и заколка следуют за головой.','Проверили руки, реквизит, направление света и тени.','Посмотрели без звука. Поворот сюжета понятен.','Послушали в наушниках и на телефоне.','Обложка читается во всех трёх форматах и сохраняет интригу.','Проверили права, профиль, разрешение на публикацию и финальный файл.'];
 function count(){$('count').textContent='Проверено '+document.querySelectorAll('#list :checked').length+' из '+tasks.length}
 tasks.forEach(s=>{let l=document.createElement('label');l.innerHTML='<input type="checkbox"> <span>'+s+'</span>';$('list').append(l)});$('list').onchange=count;$('reset').onclick=()=>{document.querySelectorAll('#list input').forEach(x=>x.checked=false);count()};count();
 window.addEventListener('load',()=>{
  tabs('people',bio.map(v=>v[0]),i=>{const [n,role,a,b]=bio[i];$('bio').innerHTML='<small class="eyebrow">'+role+'</small><h3>'+n+'</h3><p>'+a+'</p><p>'+b+'</p>';const [x,y,w]=[[224,196,243],[8,214,226],[34,488,600]][i];face.drawImage(i===2?document.querySelector('.portrait img'):$('sheet'),x,y,w,w,0,0,600,600)});
- tabs('mode',['Обложка пилота','Свой макет'],i=>{edit=i;$('editor').classList.toggle('hide',!i);$('info').textContent=i?'Выберите кадр. Примерка по центру, экспорт всегда 9∶16 без линий. Файл остаётся на устройстве.':'Взгляд и фонарики ведут к одеялу. Разгадка остаётся за кадром.';paint()});
+ tabs('mode',['Архив пилота','Свой макет'],i=>{edit=i;$('editor').classList.toggle('hide',!i);$('info').textContent=i?'Выберите кадр. Примерка по центру, экспорт всегда 9∶16 без линий. Файл остаётся на устройстве.':'Взгляд и фонарики ведут к одеялу. Разгадка остаётся за кадром.';paint()});
  tabs('ratios',['9∶16','3∶4','1∶1'],i=>{ratio=[H,1440,1080][i];paint()});
 });
 </script></html>
