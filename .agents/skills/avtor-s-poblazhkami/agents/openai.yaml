@@ -1,0 +1,4 @@
+interface:
+  display_name: "Автор, который готов делать поблажки"
+  short_description: "Выпуск @ai.cherdak от идеи до публикации"
+  default_prompt: "Используй $avtor-s-poblazhkami и сделай следующую серию для @ai.cherdak от идеи до публикации."
