@@ -1,5 +1,5 @@
 # content_maker
-Делаем контент
+[@ai.cherdak](https://www.instagram.com/ai.cherdak/) · [Дизайн-система](docs/design-system/README.md) · [Шаблон выпуска](docs/design-system/episode.md)
 
 Ностальгический канал в Instagram Reels: короткие видео о радостях и переживаниях глазами художницы. В зависимости от сюжета используем самостоятельные видео в Higgsfield, рисованную анимацию и живую съёмку живописи. Производство выпусков планируем вести в Codex на iMac.
 
