@@ -1,4 +1,4 @@
 interface:
   display_name: "Мемодел"
-  short_description: "2D-мемы и аналитика Reels через Windsor.ai"
+  short_description: "2D-мемы, обложки, выпуск и аналитика Reels"
   default_prompt: "Используй $memodel и сделай мем по этому ролику с оригинальным звуком, подходящими героями и реалистичным фоном."

@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Мемодел · Вселенная мемов</title>
 <link rel="stylesheet" href="captions.css">
+<link rel="stylesheet" href="covers.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f5f2eb;color:#242633;font:16px/1.4 Arial,sans-serif}
@@ -78,7 +79,7 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 @media(max-width:600px){.castCard span,.castCard strong{padding-left:5px;padding-right:5px;font-size:12px}.castCard .play{margin:2px 4px 5px;padding:8px 2px;font-size:12px}}
 </style>
 <main>
-<header><b>Мемодел</b><span>@cherdak_memov &nbsp; / &nbsp; версия 0.5</span></header>
+<header><b>Мемодел</b><a href="#covers">Обложки · 5 шрифтов</a><span>@cherdak_memov &nbsp; / &nbsp; версия 0.6</span></header>
 <div class="layout"><section>
 <h1>Вселенная мемов</h1>
 <p>Девять соседей, пёс, кот и ворона. Выбери портрет или нажми ▶, чтобы послушать голос. <a id="try" href="#frame">Примерить надпись</a></p>
@@ -137,6 +138,22 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 <div class="row"><small>9:16 · 1080 × 1920</small><a id="download" style="color:#253C49" download>Портрет PNG</a></div>
 <p id="notice">Примерка временная. Исходники остаются на iMac.</p>
 </aside></div>
+<section id="covers">
+<h2>Обложки мемов</h2>
+<p>Основной шрифт обложек — <strong>Russo One</strong>. Выбери <a href="#cast">актёра</a> и <a href="#locationSelect">место</a> в примерочной или открой свой кадр без титров. Вторая строка выделится медовым.</p>
+<div id="coverTools">
+<label>Текст обложки<textarea id="coverText" rows="2" placeholder="Без надписи">Сел и
+поехал</textarea></label>
+<label>Проверить обрезку<select id="coverRatio">
+<option value="3/4">3:4 · Сетка</option><option value="9/16">9:16 · Целиком</option><option value="1/1">1:1 · Квадрат</option></select></label>
+<label>Заголовок<select id="coverY"><option value="615">Сверху</option><option value="960">По центру</option><option value="1290">Снизу</option></select></label>
+<input type="file" id="coverFile" accept="image/png,image/jpeg" hidden>
+<button id="coverPick">Открыть свой кадр</button><button id="coverClear" hidden>Вернуть актёра</button>
+</div>
+<div id="coverGrid" role="group" aria-label="Шрифт обложки"></div>
+<div class="row"><button id="coverSave" disabled>Скачать JPEG</button><span id="coverMessage" role="status"></span></div>
+<p>Кадр остаётся на устройстве. В файл сохраняется вся вертикальная обложка. Выбор шрифта здесь не меняет титры внутри ролика.</p>
+</section>
 </main>
 <script>
 const portraits='../../output/imagegen/meme-ink-v2/', scenes='../../video/public/episodes/';
@@ -319,4 +336,6 @@ updateLabels();
 document.fonts.ready.then(checkLines);
 new ResizeObserver(checkLines).observe(el('frame'));
 el('toggle').onchange=()=>el('guides').hidden=!el('toggle').checked;
-</script></html>
+</script>
+<script src="covers.js"></script>
+</html>
