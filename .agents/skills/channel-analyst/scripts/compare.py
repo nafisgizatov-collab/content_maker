@@ -39,6 +39,7 @@ def compare(rows, skip_percent=False):
         raise ValueError("Нет группы для сравнения")
     seen = set()
     cohort = {}
+    eligible = set()
     for row in rows:
         link = (row.get("media_permalink") or "").split("?")[0].rstrip("/")
         mid = str(row.get("media_id") or "")
@@ -47,10 +48,13 @@ def compare(rows, skip_percent=False):
             raise ValueError("Нужны уникальные публикации с ID или ссылкой")
         seen.update(keys)
         cohort[link or mid] = metrics(row, skip_percent)
+        if row.get("format_kind") == "girl_episode" and row.get("project_caption") is True:
+            eligible.add(link or mid)
     result = {}
     for key, values in cohort.items():
         skip = values["skip_pct"]
-        result[key] = {"recommend_rework_and_unpublish": None if skip is None else skip > 50}
+        recommend = key in eligible and (None if skip is None else skip > 50)
+        result[key] = {"recommend_rework_and_unpublish": recommend}
         for name, value in values.items():
             peers = [r[name] for other, r in cohort.items()
                      if other != key and r[name] is not None]
