@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>Просмотр · Проверка ролика</title>
+<style>body{display:flex;align-items:center;justify-content:center;gap:3vw;background:#171516;color:#fff4db;font:16px system-ui;margin:0;height:100vh}video{height:min(96vh,110vw);max-width:52vw}button{padding:12px;background:#ffe4a3;border:0;border-radius:8px;font-weight:bold;margin:4px}p{max-width:350px;line-height:1.55}small{color:#ebc58a}article{width:min(380px,40vw)}</style>
+<video src="/episode" controls preload="auto" playsinline></video>
+<article><small>AI.CHERDAK</small><h2>Проверка ролика</h2>
+<button id="pair">Со звуком, затем без звука</button><br>
+<button id="single">Со звуком</button><button id="silent">Без звука</button>
+<p id="info">Загрузка…</p><p id="log"></p></article>
+<script>
+const v=document.querySelector('video'),info=document.querySelector('#info'),log=document.querySelector('#log')
+let running=false,repeat=false,stalls=0,begin=0,first=0
+function play(mute,both=false){running=false;repeat=both;v.pause();v.currentTime=0;v.playbackRate=1;v.muted=mute;stalls=0;begin=performance.now();first=v.getVideoPlaybackQuality().droppedVideoFrames;v.play().catch(e=>info.textContent=e.message)}
+document.querySelector("#pair").onclick=()=>play(false,true);document.querySelector("#single").onclick=()=>play(false);document.querySelector("#silent").onclick=()=>play(true)
+v.onplaying=()=>running=true
+v.onwaiting=()=>{if(running)stalls++}
+v.onpause=()=>{if(running&&!v.ended){repeat=false;running=false;log.textContent+=' Просмотр остановлен.'}}
+v.onerror=()=>info.textContent='Ошибка '+v.error.message
+v.onloadedmetadata=()=>info.textContent=v.videoWidth+' × '+v.videoHeight+' · '+v.duration.toFixed(2)+' с'
+v.ontimeupdate=()=>info.textContent=v.currentTime.toFixed(2)+' с · '+v.playbackRate+'× · '+(v.muted?'Без звука':'Со звуком')
+v.onended=()=>{running=false;log.innerHTML+=(v.muted?'Без звука':'Со звуком')+' · '+((performance.now()-begin)/1000).toFixed(2)+' с<br>Задержек '+stalls+', пропусков '+(v.getVideoPlaybackQuality().droppedVideoFrames-first)+'<br>';if(repeat)play(true)}
+</script>
+
