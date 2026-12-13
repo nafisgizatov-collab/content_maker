@@ -12,7 +12,7 @@ FILTERS = [
     "asetrate=23600,aresample=22050",
     "acompressor=threshold=0.08:ratio=2",
     "asetrate=21000,aresample=22050",
-    "asetrate=22700,aresample=22050",
+    "anull",  # 05 · Approved garage take, original pitch and timing.
     "asetrate=23900,aresample=22050",
     "anull",
     "asetrate=23100,aresample=22050",
