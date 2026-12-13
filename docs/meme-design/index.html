@@ -5,12 +5,12 @@
 <title>Мемодел · Вселенная мемов</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f8f4ec;color:#271f26;font:16px/1.4 Arial,sans-serif}
+body{margin:0;background:#f5f2eb;color:#242633;font:16px/1.4 Arial,sans-serif}
 main{width:min(1200px,94%);margin:auto;padding-bottom:50px}
 header,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
 header{padding:21px 0;border-bottom:1px solid #c9c1b6}
 small,label,header,strong{font-weight:bold}
-header b{background:#241c24;color:#fffbee;border-radius:20px;padding:6px 15px}
+header b{background:#242633;color:#FFF4E9;border-radius:20px;padding:6px 15px}
 header span,small{font-size:12px;letter-spacing:1.3px;text-transform:uppercase}
 h1{font-size:clamp(34px,4.7vw,72px);line-height:1;letter-spacing:-.055em;margin:28px 0 12px}
 h2{font-size:24px;letter-spacing:-.04em;margin:18px 0 12px}
@@ -21,42 +21,66 @@ aside{position:sticky;top:10px;align-self:start;padding-top:20px}
 button,select,textarea{font:inherit;color:inherit;cursor:pointer;background:#fffdf9;border:1px solid #d6cec4;border-radius:12px}
 button{padding:0;overflow:hidden;text-align:left;position:relative}
 button img{width:100%;height:clamp(115px,13vw,178px);object-fit:contain;display:block;object-position:center bottom}
-button:nth-child(3n+1) img{background:#e8dfef}
-button:nth-child(3n+2) img{background:#f6d5aa}
-button:nth-child(3n) img{background:#c9e0db}
+button:nth-child(3n+1) img{background:#b3d4e5}
+button:nth-child(3n+2) img{background:#e4d3bf}
+button:nth-child(3n) img{background:#ccdadb}
 button strong{display:block;padding:8px 10px;font-size:15px}
 button small{position:absolute;top:8px;left:8px}
-button[aria-pressed=true]{outline:3px solid #241c24;outline-offset:1px}
+button[aria-pressed=true]{outline:3px solid #242633;outline-offset:1px}
 button:hover img{filter:brightness(1.05)}
 #frame{position:relative;margin:10px auto 15px;width:min(100%,36vh);aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#403743;container-type:inline-size}
 #room,#actor,#title,#guides{position:absolute}
 #room{width:100%;height:100%;object-fit:cover}
-#actor{width:84%;bottom:-2%;left:8%;filter:drop-shadow(1cqw 2cqw 1.8cqw #190e1840)}
-#title{top:13.90625%;left:6.389%;width:82.778%;font:900 5.55556cqw/1.12 Arial,sans-serif;letter-spacing:-.148cqw;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;color:#fffbee;-webkit-text-stroke:.8333cqw #241c24;paint-order:stroke fill;text-shadow:0 .46cqw .93cqw #16122888}
-#guides{inset:13.9% 12.04% 18.75% 6.39%;border:1px dashed #fffbee;box-shadow:0 0 0 100vh #120f2359}
+#actor{width:84%;bottom:-2%;left:8%;filter:none}
+#title{top:13.90625%;left:6.389%;width:82.778%;font:900 5.55556cqw/1.12 Arial,sans-serif;letter-spacing:-.148cqw;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;color:#FFF4E9;-webkit-text-stroke:.8333cqw #242633;paint-order:stroke fill;text-shadow:none}
+#guides{inset:13.9% 12.04% 18.75% 6.39%;border:1px dashed #FFF4E9;box-shadow:0 0 0 100vh #120f2359}
 label{font-size:14px}
 select,textarea{display:block;width:100%;padding:10px;margin:6px 0 10px}
 textarea{cursor:text;resize:vertical}
-#profile{margin-top:22px;border-left:5px solid #ad4935;padding:6px 15px;background:#efe7dd}
+#profile{margin-top:22px;border-left:5px solid #D37E64;padding:6px 15px;background:#efe7dd}
 #profile h2{margin:5px 0}
 details{border-top:1px solid #c9c1b6;padding:14px 0}
 summary{cursor:pointer;font-weight:bold}
 i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid #aaa;vertical-align:middle}
 @media(max-width:740px){.layout{display:flex;flex-direction:column}aside{position:static}button strong{font-size:12px;padding:6px}#cast{gap:7px}button small{font-size:10px;left:4px}header span{font-size:10px}#frame{width:min(80%,340px)}}
+#inks{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:20px}
+.swatch{font-size:14px;min-width:0}
+.swatch i{width:100%;height:44px;border-radius:6px;border:1px solid #24263322}
+.swatch code{display:block;color:#44535c}
+#period{width:auto;margin:0;padding:7px 10px;background:#fffdf9;font-size:14px}
+#reference{display:block;width:100%;max-width:480px;border-radius:8px;margin:12px auto}
+#cast button small{background:#fff4e9e6;border-radius:4px;padding:1px 3px}
+@media(max-width:600px){#inks{grid-template-columns:repeat(3,1fr)}.row{flex-wrap:wrap}}
 </style>
 <main>
-<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.1</span></header>
+<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.2</span></header>
 <div class="layout"><section>
 <h1>Вселенная мемов</h1>
 <p>Выбери героя и примерь к нему ситуацию. В кадре можно менять фон и текст.</p>
-<div class="row"><h2>Актёрский состав</h2><small>09 типажей</small></div>
+<div class="row"><h2>Актёрский состав</h2><select id="period" aria-label="Версия персонажей"><option value="ink">Рисованные · 2D</option><option value="original">Прежние · 3D</option></select></div>
 <div id="cast"></div>
 <div id="profile" aria-live="polite"></div>
+<h2>Палитра мемов</h2>
+<p>Ориентир — Роберт Саакянц. Узкие глаза, скупая мимика, широкие плечи. Тонкая линия на лице, густая кисть в складках одежды.</p>
+<div id="inks"><div class="swatch"><i style="background:#242633"></i><b>Тушь</b><code>#242633</code></div>
+<div class="swatch"><i style="background:#253C49"></i><b>Складка</b><code>#253C49</code></div>
+<div class="swatch"><i style="background:#68A5CB"></i><b>Воздух</b><code>#68A5CB</code></div>
+<div class="swatch"><i style="background:#7CB4D5"></i><b>Свет</b><code>#7CB4D5</code></div>
+<div class="swatch"><i style="background:#70868B"></i><b>Шифер</b><code>#70868B</code></div>
+<div class="swatch"><i style="background:#C5B4A2"></i><b>Песочный</b><code>#C5B4A2</code></div>
+<div class="swatch"><i style="background:#FFF4E9"></i><b>Лицо</b><code>#FFF4E9</code></div>
+<div class="swatch"><i style="background:#F4DDD7"></i><b>Полутон</b><code>#F4DDD7</code></div>
+<div class="swatch"><i style="background:#744A41"></i><b>Каштан</b><code>#744A41</code></div>
+<div class="swatch"><i style="background:#D37E64"></i><b>Терракота</b><code>#D37E64</code></div>
+</div>
+<details><summary>Посмотреть кадр, по которому подобраны цвета</summary>
+<img id="reference" alt="Кадр-ориентир для рисовки и палитры" src="../../output/imagegen/meme-ink-v2/reference.png">
+<p>Десять оттенков взяты из присланного кадра. Голубой задаёт среду, тушь очерчивает силуэт, терракота выделяет одну маленькую деталь.</p></details>
 <h2>Как устроена сцена</h2>
 <details open><summary>01 &nbsp; Узнаваемая нелепость</summary>
 <p>Герой решил сэкономить три секунды на шнурках. Крупно видим палец между пяткой и задником. Пятка опускается. Герой на миг застывает. Только теперь переводит взгляд на зрителя.</p></details>
 <details><summary>02 &nbsp; Свет и глубина</summary><p>Сначала фото комнаты, затем тень и герой, сверху край стола или одеяла. Проверь, куда падает свет. Примерочная показывает крупность лица и текст. В ролике позу и освещение подгоняем под конкретное место.</p></details>
-<details><summary>03 &nbsp; Надпись в кадре</summary><p><i style="background:#fffbee"></i> #FFFBEE &nbsp; <i style="background:#241c24"></i> #241C24</p><p>Arial 900, 60 пикселей, обводка 9. Уровень заголовка 267, уровень реплик 1410. Направляющая показывает рабочие поля для текста.</p></details>
+<details><summary>03 &nbsp; Надпись в кадре</summary><p><i style="background:#FFF4E9"></i> #FFF4E9 &nbsp; <i style="background:#242633"></i> #242633</p><p>Arial 900, 60 пикселей, обводка 9. Уровень заголовка 267, уровень реплик 1410. Направляющая показывает рабочие поля для текста.</p></details>
 </section>
 <aside>
 <div class="row"><strong>Примерочная</strong><label><input id="toggle" type="checkbox"> Поля Reels</label></div>
@@ -70,18 +94,18 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 <label>Надпись<textarea id="caption" rows="3">когда пытаешься уснуть,
 но у твоей подушки
 снова тахикардия</textarea></label>
-<small>9:16 · 1080 × 1920</small>
+<div class="row"><small>9:16 · 1080 × 1920</small><a id="download" style="color:#253C49" download>Сохранить PNG</a></div>
 <p id="notice">Примерка временная. Исходники остаются на iMac.</p>
 </aside></div>
 </main>
 <script>
 const portraits='../../output/imagegen/meme-', scenes='../../video/public/episodes/';
 const roles=[
-['Скептик',portraits+'trio/01-diva.png','Стрелки и густые брови','Выслушивает сомнительную отговорку. Глаза уходят в сторону, одна бровь медленно поднимается.'],
+['Скептик',portraits+'trio/01-diva.png','Каре, жемчуг и вздёрнутая бровь','Выслушивает сомнительную отговорку. Глаза уходят в сторону, одна бровь медленно поднимается.'],
 ['Душа вечеринки',portraits+'trio/02-party.png','Колпак и седой хвост','Единственная ещё хочет танцевать. Дожидается тишины и расплывается в улыбке.'],
 ['Сплетница',portraits+'trio/03-gossip.png','Бигуди и серьги-вишни','Делает вид, что не слушает. На главном слове поворачивается всем корпусом.'],
-['Невозмутимый',portraits+'men/01-moustache.png','Усы и спокойный взгляд','Пока вокруг паника, следит за происходящим одними глазами.'],
-['Советчик',portraits+'men/02-smirk.png','Самоуверенная ухмылка','Берётся за ремонт. Когда всё пошло не так, улыбка держится ещё мгновение.'],
+['Невозмутимый',portraits+'men/01-moustache.png','Усы, жёсткий воротник и спокойный взгляд','Пока вокруг паника, следит за происходящим одними глазами.'],
+['Советчик',portraits+'men/02-smirk.png','Кок, золотой зуб и самоуверенная ухмылка','Берётся за ремонт. Когда всё пошло не так, улыбка держится ещё мгновение.'],
 ['Паникёр',portraits+'men/03-panic.png','Очки и тревожный взгляд','Сначала проверяет собеседника, потом предмет в руках, потом снова собеседника.'],
 ['Девушка',portraits+'pair/01-girl.png','Сиреневая футболка','Почти уснула. На первый стук приоткрывает один глаз, на второй уже смотрит в потолок.'],
 ['Парень',portraits+'pair/02-guy.png','Зелёный свитер','Пытается сохранить лицо. Неловкая улыбка исчезает, когда пятка прижимает палец.'],
@@ -90,17 +114,23 @@ const roles=[
 const el=id=>document.getElementById(id);
 function missing(){el('notice').textContent='Для просмотра нужны папки output/imagegen и video/public/episodes на iMac.'}
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)missing()},true);
-roles.forEach(([name,src,traits,action],i)=>{
+function showCast(index){
+el('cast').replaceChildren();
+roles.forEach(([name,original,traits,action],i)=>{
+ const src=el('period').value==='ink'?portraits+'ink-v2/0'+(i+1)+'.png':original;
  const btn=document.createElement('button');
  btn.innerHTML='<small>0'+(i+1)+'</small><img alt="" src="'+src+'"><strong>'+name+'</strong>';
  btn.onclick=()=>{
   for(const item of el('cast').children)item.setAttribute('aria-pressed',String(item===btn));
-  el('actor').src=src;el('actor').alt=name;
+  el('actor').src=src;el('actor').alt=name;el('download').href=src;el('download').download='0'+(i+1)+'-'+el('period').value+'.png';
   el('profile').innerHTML='<small>Проба реакции · 0'+(i+1)+'</small><h2>'+name+'</h2><b>'+traits+'</b><p>'+action+'</p>';
  };
  el('cast').append(btn);
 });
-el('cast').children[6].click();
+el('cast').children[index].click();
+}
+el('period').onchange=()=>showCast(Array.from(el('cast').children).findIndex(b=>b.getAttribute('aria-pressed')==='true'));
+showCast(6);
 el('locationSelect').onchange=()=>el('room').src=scenes+el('locationSelect').value;
 el('locationSelect').onchange();
 el('caption').oninput=()=>el('title').textContent=el('caption').value;
