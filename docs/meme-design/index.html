@@ -21,9 +21,9 @@ aside{position:sticky;top:10px;align-self:start;padding-top:20px}
 button,select,textarea{font:inherit;color:inherit;cursor:pointer;background:#fffdf9;border:1px solid #d6cec4;border-radius:12px}
 button{padding:0;overflow:hidden;text-align:left;position:relative}
 button img{width:100%;height:clamp(115px,13vw,178px);object-fit:contain;display:block;object-position:center bottom}
-button:nth-child(3n+1) img{background:#b3d4e5}
-button:nth-child(3n+2) img{background:#e4d3bf}
-button:nth-child(3n) img{background:#ccdadb}
+.castCard:nth-child(3n+1) img{background:#b3d4e5}
+.castCard:nth-child(3n+2) img{background:#e4d3bf}
+.castCard:nth-child(3n) img{background:#ccdadb}
 button strong{display:block;padding:8px 10px;font-size:15px}
 button small{position:absolute;top:8px;left:8px}
 button[aria-pressed=true]{outline:3px solid #242633;outline-offset:1px}
@@ -51,15 +51,30 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 #reference{display:block;width:100%;max-width:480px;border-radius:8px;margin:12px auto}
 #cast button small{background:#fff4e9e6;border-radius:4px;padding:1px 3px}
 @media(max-width:600px){#inks{grid-template-columns:repeat(3,1fr)}.row{flex-wrap:wrap}}
+.castCard{min-width:0;display:flex;flex-direction:column;position:relative;background:#fffdf9;border-radius:12px;border:1px solid #d6cec4}
+.castCard>button:first-child{width:100%;border:0;display:flex;flex-direction:column;flex:1}
+.castCard img{flex:none}
+.castCard span{font-size:13px;padding:0 10px 8px;line-height:1.24;overflow-wrap:anywhere}
+.castCard .play{margin:0 8px 8px;background:#253C49;border:0;color:#FFF4E9;padding:8px 10px;text-align:center;font-size:14px}
+.castCard .play:hover,.castCard .play.playing{background:#744A41}
+.castCard strong{padding-bottom:3px;overflow-wrap:anywhere;max-width:100%}
+#profile p{margin:5px 0 10px}
+#actor.animal{bottom:8%;width:64%;left:18%}
+#playAll{background:#253C49;color:#fff4e9;border:0;padding:9px 14px}
+#voiceStatus{font-size:14px}
+@media(max-width:600px){.castCard span,.castCard strong{padding-left:5px;padding-right:5px;font-size:12px}.castCard .play{margin:2px 4px 5px;padding:8px 2px;font-size:12px}}
 </style>
 <main>
-<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.2</span></header>
+<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.3</span></header>
 <div class="layout"><section>
 <h1>Вселенная мемов</h1>
-<p>Выбери героя и примерь к нему ситуацию. В кадре можно менять фон и текст.</p>
+<p>Девять соседей, пёс, кот и ворона. Выбери портрет или нажми ▶, чтобы послушать голос.</p>
 <div class="row"><h2>Актёрский состав</h2><select id="period" aria-label="Версия персонажей"><option value="ink">Рисованные · 2D</option><option value="original">Прежние · 3D</option></select></div>
+<div class="row" style="margin-bottom:14px"><button id="playAll">▶ Все 12 голосов</button><span id="voiceStatus" role="status">Голосовые пробы · SpeechKit</span></div>
+<audio id="voice" preload="none"></audio>
 <div id="cast"></div>
 <div id="profile" aria-live="polite"></div>
+<details><summary>Во дворе · Домофон в шесть утра</summary><p>В шесть утра Галя изображает домофон. Шлагбаум прячется за Костика. Тот решает, что ему открыли, и дёргает запертую дверь. Лера после ночной смены идёт к трубке. Когда возвращается, Батон уже спит на её подушке. На следующий день в 5:59 кот сидит у окна и ждёт, когда Галя откроет клюв.</p></details>
 <h2>Палитра мемов</h2>
 <p>Ориентир — Роберт Саакянц. Узкие глаза, скупая мимика, широкие плечи. Тонкая линия на лице, густая кисть в складках одежды.</p>
 <div id="inks"><div class="swatch"><i style="background:#242633"></i><b>Тушь</b><code>#242633</code></div>
@@ -109,27 +124,149 @@ const roles=[
 ['Паникёр',portraits+'men/03-panic.png','Очки и тревожный взгляд','Сначала проверяет собеседника, потом предмет в руках, потом снова собеседника.'],
 ['Девушка',portraits+'pair/01-girl.png','Сиреневая футболка','Почти уснула. На первый стук приоткрывает один глаз, на второй уже смотрит в потолок.'],
 ['Парень',portraits+'pair/02-guy.png','Зелёный свитер','Пытается сохранить лицо. Неловкая улыбка исчезает, когда пятка прижимает палец.'],
-['Батя',scenes+'night/dad.png','Лысина, тяжёлые веки и пышные усы','Храп слышит вся комната. У самого спящего на выдохе едва шевелятся усы.']
+['Батя',scenes+'night/dad.png','Лысина, тяжёлые веки и пышные усы','Храп слышит вся комната. У самого спящего на выдохе едва шевелятся усы.'],
+['Пёс',null,'Одно ухо торчком, другое висит','На звонок сначала встаёт ухо. Потом весь пёс исчезает за спиной курьера.'],
+['Кот',null,'Рыжая спина, светлая манишка','Сдвигает лапы ровно на середину подушки. Медленно прикрывает глаза.'],
+['Ворона',null,'Серые плечи и два пера на макушке','Наклоняет голову, выдерживает паузу и точь-в-точь повторяет звонок.']
 ];
 const el=id=>document.getElementById(id);
 function missing(){el('notice').textContent='Для просмотра нужны папки output/imagegen и video/public/episodes на iMac.'}
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)missing()},true);
+const castData=[
+ [
+  "Жанна Аркадьевна",
+  "Начальница отдела кадров",
+  "После её «расскажите немного о себе» хочется сразу извиниться.",
+  "julia",
+  "Холодная вежливость"
+ ],
+ [
+  "Римма Павловна",
+  "Тамада",
+  "В лифте успевает познакомить всех до третьего этажа. На четвёртом уже конкурс.",
+  "jane",
+  "Праздничный напор"
+ ],
+ [
+  "Зоя Семёновна",
+  "Консьержка",
+  "Знает, кто к кому приехал, пока гость ещё ищет нужный подъезд.",
+  "marina",
+  "Заговорщический шёпот"
+ ],
+ [
+  "Борис Львович",
+  "Начальник аварийной службы",
+  "Даже когда у него самого с потолка льёт, первым делом просит номер заявки.",
+  "kirill",
+  "Невозмутимый бас"
+ ],
+ [
+  "Эдик",
+  "Продавец подержанных машин",
+  "Выходит посмотреть, как сосед меняет колесо. Через минуту продаёт ему машину.",
+  "ermil",
+  "Улыбка и пауза перед именем"
+ ],
+ [
+  "Аркаша",
+  "Инженер по охране труда",
+  "Спотыкается о табличку «Осторожно, скользкий пол», которую только что поставил.",
+  "anton",
+  "Спотыкается на первом слоге"
+ ],
+ [
+  "Лера",
+  "Оператор ночной техподдержки",
+  "За смену просит сорок человек перезагрузиться. Самой удаётся прилечь только под утро.",
+  "dasha",
+  "Сонная ровная дикция"
+ ],
+ [
+  "Костик",
+  "Курьер",
+  "Всегда пишет «я у подъезда». Потом уже смотрит, у чьего.",
+  "alexander",
+  "Торопливое начало и заминка"
+ ],
+ [
+  "Геннадий Петрович",
+  "Мастер по ремонту холодильников",
+  "По гулу через стенку узнаёт марку компрессора. Свой храп отрицает.",
+  "filipp",
+  "Медленный низкий гул"
+ ],
+ [
+  "Шлагбаум",
+  "Пёс · охранник подъезда",
+  "Пёс Геннадия Петровича. Пропускает своих, чужих и всех с пакетом. При звуке домофона прячется за Костика.",
+  "zahar",
+  "Коротко и басовито"
+ ],
+ [
+  "Батон",
+  "Кот · хозяин тёплого места",
+  "Живёт у Леры. Если она встаёт с кровати, считает, что место освободилось навсегда.",
+  "madi_ru",
+  "Начинает с мурчания"
+ ],
+ [
+  "Галя",
+  "Ворона · голос домофона",
+  "Гнездится над козырьком. От Зои Семёновны переняла интонацию, от домофона — сигнал вызова.",
+  "omazh",
+  "Высокий дребезжащий голос"
+ ]
+];
+const num=i=>String(i+1).padStart(2,'0');
+const player=el('voice');
+let current=-1,all=false,serial=0;
+function stopVoice(message='Голосовые пробы · SpeechKit'){
+ serial++;player.pause();current=-1;all=false;
+ el('playAll').textContent='▶ Все 12 голосов';
+ el('voiceStatus').textContent=message;
+ document.querySelectorAll('.play.playing').forEach(b=>{b.textContent='▶ Голос';b.classList.remove('playing')});
+}
+function playVoice(i,sequence=false){
+ stopVoice();
+ const id=serial;
+ all=sequence;current=i;
+ const card=el('cast').children[i];
+ card.querySelector('.pick').click();
+ const b=card.querySelector('.play');
+ b.textContent='■ Стоп'; b.classList.add('playing');
+ el('voiceStatus').textContent=num(i)+' · '+castData[i][0];
+ if(all)el('playAll').textContent='■ Остановить';
+ player.src='../../output/audio/meme-cast-v1/preview/'+num(i)+'.wav';
+ player.onended=()=>{if(serial!==id)return;if(all&&i+1<roles.length)playVoice(i+1,true);else stopVoice()};
+ player.play().catch(()=>{if(serial===id)stopVoice('Не удалось открыть WAV на iMac')});
+}
+el('playAll').onclick=()=>all?stopVoice():playVoice(0,true);
 function showCast(index){
+stopVoice();
 el('cast').replaceChildren();
 roles.forEach(([name,original,traits,action],i)=>{
- const src=el('period').value==='ink'?portraits+'ink-v2/0'+(i+1)+'.png':original;
- const btn=document.createElement('button');
- btn.innerHTML='<small>0'+(i+1)+'</small><img alt="" src="'+src+'"><strong>'+name+'</strong>';
+ const ink=el('period').value==='ink'||!original;
+ const src=ink?portraits+'ink-v2/'+num(i)+'.png':original;
+ const [person,job,story,voice,tone]=castData[i];
+ const card=document.createElement('div');card.className='castCard';
+ const btn=document.createElement('button');btn.className='pick';
+ btn.innerHTML='<small>'+num(i)+'</small><img alt="" src="'+src+'"><strong>'+person+'</strong><span>'+job+'</span>';
  btn.onclick=()=>{
-  for(const item of el('cast').children)item.setAttribute('aria-pressed',String(item===btn));
-  el('actor').src=src;el('actor').alt=name;el('download').href=src;el('download').download='0'+(i+1)+'-'+el('period').value+'.png';
-  el('profile').innerHTML='<small>Проба реакции · 0'+(i+1)+'</small><h2>'+name+'</h2><b>'+traits+'</b><p>'+action+'</p>';
+  if(current!==i&&current!==-1)stopVoice();
+  for(const item of el('cast').querySelectorAll('.pick'))item.setAttribute('aria-pressed',String(item===btn));
+  el('actor').src=src;el('actor').alt=name;el('actor').classList.toggle('animal',!original);
+  el('download').href=src;el('download').download=num(i)+(ink?'-ink':'-original')+'.png';
+  el('profile').innerHTML='<small>'+num(i)+' · '+name+'</small><h2>'+person+'</h2><b>'+job+'</b><p>'+story+'</p><b>'+traits+'</b><p>'+action+'</p><p>Голос · '+voice+' — '+tone+'</p>';
  };
- el('cast').append(btn);
+ const play=document.createElement('button');play.className='play';play.textContent='▶ Голос';
+ play.setAttribute('aria-label','Включить или остановить голос — '+person);
+ play.onclick=()=>current===i?stopVoice():playVoice(i);
+ card.append(btn,play);el('cast').append(card);
 });
-el('cast').children[index].click();
+el('cast').children[index].querySelector('.pick').click();
 }
-el('period').onchange=()=>showCast(Array.from(el('cast').children).findIndex(b=>b.getAttribute('aria-pressed')==='true'));
+el('period').onchange=()=>showCast(Array.from(el('cast').querySelectorAll('.pick')).findIndex(b=>b.getAttribute('aria-pressed')==='true'));
 showCast(6);
 el('locationSelect').onchange=()=>el('room').src=scenes+el('locationSelect').value;
 el('locationSelect').onchange();
