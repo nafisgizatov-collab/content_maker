@@ -5,7 +5,7 @@ description: Планируй вертикальные Reels до 60 секун�
 
 # Оркестратор Reels через Higgsfield MCP
 
-Работай в локальном проекте на iMac. Основной процесс — Remotion и [remotion-reels-workflow](../remotion-reels-workflow/SKILL.md). Применяй [soyuzmultfilm-palette](../soyuzmultfilm-palette/SKILL.md) к рисункам и оформлению. Обращайся к Higgsfield для отдельных сложных планов, где локальная проба не дала нужного движения. До подключения сервиса или платной генерации согласуй с пользователем планы и стоимость.
+Мультфильмы про девочку создаём, монтируем и дорабатываем на ноутбуке Windows в `C:\Content_Maker`. Мемы канала делаем на iMac. Основной процесс — Remotion и [remotion-reels-workflow](../remotion-reels-workflow/SKILL.md). Применяй [soyuzmultfilm-palette](../soyuzmultfilm-palette/SKILL.md) к рисункам и оформлению. Обращайся к Higgsfield для отдельных сложных планов, где локальная проба не дала нужного движения. До подключения сервиса или платной генерации согласуй с пользователем планы и стоимость.
 
 ## Команды «через магию» и «по волшебству»
 
