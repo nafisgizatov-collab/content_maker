@@ -1,0 +1,31 @@
+@import "./nunito.css";
+
+/* Классы общие для примерочной и новых композиций 1080 × 1920. */
+.meme-captions {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  container-type: inline-size;
+}
+.meme-title, .meme-dialogue {
+  position: absolute;
+  left: calc(100cqw * 84 / 1080);
+  width: calc(100cqw * 850 / 1080);
+  text-align: center;
+  font: 900 calc(100cqw * 68 / 1080)/1.13 "Nunito", sans-serif;
+  letter-spacing: calc(-100cqw * .5 / 1080);
+  white-space: pre-line;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  color: #FFF4DF;
+  -webkit-text-stroke: calc(100cqw * 10 / 1080) #242633;
+  paint-order: stroke fill;
+  text-shadow: 0 calc(100cqw * 5 / 1080) #242633;
+}
+.meme-title { top: 15%; }
+.meme-title .accent { color: #FFDA77; }
+.meme-dialogue {
+  bottom: 20.833333%;
+  font-size: calc(100cqw * 56 / 1080);
+  -webkit-text-stroke-width: calc(100cqw * 9 / 1080);
+}
