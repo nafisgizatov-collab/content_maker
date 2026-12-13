@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мемодел · Вселенная мемов</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f4ec;color:#271f26;font:16px/1.4 Arial,sans-serif}
+main{width:min(1200px,94%);margin:auto;padding-bottom:50px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:21px 0;border-bottom:1px solid #c9c1b6}
+small,label,header,strong{font-weight:bold}
+header b{background:#241c24;color:#fffbee;border-radius:20px;padding:6px 15px}
+header span,small{font-size:12px;letter-spacing:1.3px;text-transform:uppercase}
+h1{font-size:clamp(34px,4.7vw,72px);line-height:1;letter-spacing:-.055em;margin:28px 0 12px}
+h2{font-size:24px;letter-spacing:-.04em;margin:18px 0 12px}
+p{margin:7px 0 15px}
+.layout{display:grid;grid-template-columns:1fr minmax(295px,32%);gap:5%}
+aside{position:sticky;top:10px;align-self:start;padding-top:20px}
+#cast{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+button,select,textarea{font:inherit;color:inherit;cursor:pointer;background:#fffdf9;border:1px solid #d6cec4;border-radius:12px}
+button{padding:0;overflow:hidden;text-align:left;position:relative}
+button img{width:100%;height:clamp(115px,13vw,178px);object-fit:contain;display:block;object-position:center bottom}
+button:nth-child(3n+1) img{background:#e8dfef}
+button:nth-child(3n+2) img{background:#f6d5aa}
+button:nth-child(3n) img{background:#c9e0db}
+button strong{display:block;padding:8px 10px;font-size:15px}
+button small{position:absolute;top:8px;left:8px}
+button[aria-pressed=true]{outline:3px solid #241c24;outline-offset:1px}
+button:hover img{filter:brightness(1.05)}
+#frame{position:relative;margin:10px auto 15px;width:min(100%,36vh);aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#403743;container-type:inline-size}
+#room,#actor,#title,#guides{position:absolute}
+#room{width:100%;height:100%;object-fit:cover}
+#actor{width:84%;bottom:-2%;left:8%;filter:drop-shadow(1cqw 2cqw 1.8cqw #190e1840)}
+#title{top:13.90625%;left:6.389%;width:82.778%;font:900 5.55556cqw/1.12 Arial,sans-serif;letter-spacing:-.148cqw;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;color:#fffbee;-webkit-text-stroke:.8333cqw #241c24;paint-order:stroke fill;text-shadow:0 .46cqw .93cqw #16122888}
+#guides{inset:13.9% 12.04% 18.75% 6.39%;border:1px dashed #fffbee;box-shadow:0 0 0 100vh #120f2359}
+label{font-size:14px}
+select,textarea{display:block;width:100%;padding:10px;margin:6px 0 10px}
+textarea{cursor:text;resize:vertical}
+#profile{margin-top:22px;border-left:5px solid #ad4935;padding:6px 15px;background:#efe7dd}
+#profile h2{margin:5px 0}
+details{border-top:1px solid #c9c1b6;padding:14px 0}
+summary{cursor:pointer;font-weight:bold}
+i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid #aaa;vertical-align:middle}
+@media(max-width:740px){.layout{display:flex;flex-direction:column}aside{position:static}button strong{font-size:12px;padding:6px}#cast{gap:7px}button small{font-size:10px;left:4px}header span{font-size:10px}#frame{width:min(80%,340px)}}
+</style>
+<main>
+<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.1</span></header>
+<div class="layout"><section>
+<h1>Вселенная мемов</h1>
+<p>Выбери героя и примерь к нему ситуацию. В кадре можно менять фон и текст.</p>
+<div class="row"><h2>Актёрский состав</h2><small>09 типажей</small></div>
+<div id="cast"></div>
+<div id="profile" aria-live="polite"></div>
+<h2>Как устроена сцена</h2>
+<details open><summary>01 &nbsp; Узнаваемая нелепость</summary>
+<p>Герой решил сэкономить три секунды на шнурках. Крупно видим палец между пяткой и задником. Пятка опускается. Герой на миг застывает. Только теперь переводит взгляд на зрителя.</p></details>
+<details><summary>02 &nbsp; Свет и глубина</summary><p>Сначала фото комнаты, затем тень и герой, сверху край стола или одеяла. Проверь, куда падает свет. Примерочная показывает крупность лица и текст. В ролике позу и освещение подгоняем под конкретное место.</p></details>
+<details><summary>03 &nbsp; Надпись в кадре</summary><p><i style="background:#fffbee"></i> #FFFBEE &nbsp; <i style="background:#241c24"></i> #241C24</p><p>Arial 900, 60 пикселей, обводка 9. Уровень заголовка 267, уровень реплик 1410. Направляющая показывает рабочие поля для текста.</p></details>
+</section>
+<aside>
+<div class="row"><strong>Примерочная</strong><label><input id="toggle" type="checkbox"> Поля Reels</label></div>
+<div id="frame"><img id="room" alt=""><img id="actor" alt=""><div id="title"></div><div id="guides" hidden></div></div>
+<label>Место<select id="locationSelect">
+<option value="sleep/room.jpg">Спальня у окна</option>
+<option value="night/beds.png">Ночь, две кровати</option>
+<option value="hall/room.png">Прихожая</option>
+<option value="heat/room.png">Комната с батареей</option>
+</select></label>
+<label>Надпись<textarea id="caption" rows="3">когда пытаешься уснуть,
+но у твоей подушки
+снова тахикардия</textarea></label>
+<small>9:16 · 1080 × 1920</small>
+<p id="notice">Примерка временная. Исходники остаются на iMac.</p>
+</aside></div>
+</main>
+<script>
+const portraits='../../output/imagegen/meme-', scenes='../../video/public/episodes/';
+const roles=[
+['Скептик',portraits+'trio/01-diva.png','Стрелки и густые брови','Выслушивает сомнительную отговорку. Глаза уходят в сторону, одна бровь медленно поднимается.'],
+['Душа вечеринки',portraits+'trio/02-party.png','Колпак и седой хвост','Единственная ещё хочет танцевать. Дожидается тишины и расплывается в улыбке.'],
+['Сплетница',portraits+'trio/03-gossip.png','Бигуди и серьги-вишни','Делает вид, что не слушает. На главном слове поворачивается всем корпусом.'],
+['Невозмутимый',portraits+'men/01-moustache.png','Усы и спокойный взгляд','Пока вокруг паника, следит за происходящим одними глазами.'],
+['Советчик',portraits+'men/02-smirk.png','Самоуверенная ухмылка','Берётся за ремонт. Когда всё пошло не так, улыбка держится ещё мгновение.'],
+['Паникёр',portraits+'men/03-panic.png','Очки и тревожный взгляд','Сначала проверяет собеседника, потом предмет в руках, потом снова собеседника.'],
+['Девушка',portraits+'pair/01-girl.png','Сиреневая футболка','Почти уснула. На первый стук приоткрывает один глаз, на второй уже смотрит в потолок.'],
+['Парень',portraits+'pair/02-guy.png','Зелёный свитер','Пытается сохранить лицо. Неловкая улыбка исчезает, когда пятка прижимает палец.'],
+['Батя',scenes+'night/dad.png','Лысина, тяжёлые веки и пышные усы','Храп слышит вся комната. У самого спящего на выдохе едва шевелятся усы.']
+];
+const el=id=>document.getElementById(id);
+function missing(){el('notice').textContent='Для просмотра нужны папки output/imagegen и video/public/episodes на iMac.'}
+document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)missing()},true);
+roles.forEach(([name,src,traits,action],i)=>{
+ const btn=document.createElement('button');
+ btn.innerHTML='<small>0'+(i+1)+'</small><img alt="" src="'+src+'"><strong>'+name+'</strong>';
+ btn.onclick=()=>{
+  for(const item of el('cast').children)item.setAttribute('aria-pressed',String(item===btn));
+  el('actor').src=src;el('actor').alt=name;
+  el('profile').innerHTML='<small>Проба реакции · 0'+(i+1)+'</small><h2>'+name+'</h2><b>'+traits+'</b><p>'+action+'</p>';
+ };
+ el('cast').append(btn);
+});
+el('cast').children[6].click();
+el('locationSelect').onchange=()=>el('room').src=scenes+el('locationSelect').value;
+el('locationSelect').onchange();
+el('caption').oninput=()=>el('title').textContent=el('caption').value;
+el('caption').oninput();
+el('toggle').onchange=()=>el('guides').hidden=!el('toggle').checked;
+</script></html>
