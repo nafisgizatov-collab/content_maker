@@ -27,7 +27,8 @@ def check(card, expected):
         raise ValueError("Нет раунда приёмки")
     block = re.split(r"(?m)^#{1,3} ", rounds[-1], maxsplit=1)[0]
     keys = ["Комплект SHA-256", "Наблюдения эмпата", "Критик-эмпат",
-            "Наблюдения логика", "Критик-логик", "Итог"]
+            "Наблюдения логика", "Критик-логик",
+            "Наблюдения перфекциониста анимации", "Критик-перфекционист анимации", "Итог"]
     fields = []
     for line in block.splitlines():
         key, sep, value = line.partition(" — ")
@@ -35,14 +36,14 @@ def check(card, expected):
             fields.append((key.removeprefix("- "), value.strip()))
     if [k for k, _ in fields] != keys:
         raise ValueError("Незавершённый раунд или нарушен порядок полей")
-    digest, empathy, first, logic, second, result = [v for _, v in fields]
+    digest, empathy, first, logic, second, animation, third, result = [v for _, v in fields]
     if digest != expected:
         raise ValueError("Изменился комплект выпуска")
-    for notes in (empathy, logic):
+    for notes in (empathy, logic, animation):
         if not re.search(r"\b\d+:[0-5]\d\b", notes):
-            raise ValueError("Нужны наблюдения обоих критиков с таймкодами")
-    if first != "Можно выкладывать" or second != first or result != "Принято":
-        raise ValueError("Нет двух положительных решений и итога «Принято»")
+            raise ValueError("Нужны наблюдения всех трёх критиков с таймкодами")
+    if first != "Можно выкладывать" or second != first or third != first or result != "Принято":
+        raise ValueError("Нет трёх положительных решений и итога «Принято»")
 
 
 def main():
