@@ -47,7 +47,6 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 .swatch{font-size:14px;min-width:0}
 .swatch i{width:100%;height:44px;border-radius:6px;border:1px solid #24263322}
 .swatch code{display:block;color:#44535c}
-#period{width:auto;margin:0;padding:7px 10px;background:#fffdf9;font-size:14px}
 #reference{display:block;width:100%;max-width:480px;border-radius:8px;margin:12px auto}
 #cast button small{background:#fff4e9e6;border-radius:4px;padding:1px 3px}
 @media(max-width:600px){#inks{grid-template-columns:repeat(3,1fr)}.row{flex-wrap:wrap}}
@@ -65,11 +64,11 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 @media(max-width:600px){.castCard span,.castCard strong{padding-left:5px;padding-right:5px;font-size:12px}.castCard .play{margin:2px 4px 5px;padding:8px 2px;font-size:12px}}
 </style>
 <main>
-<header><b>Мемодел</b><span>@cherdak.mem &nbsp; / &nbsp; версия 0.3</span></header>
+<header><b>Мемодел</b><span>@cherdak_memov &nbsp; / &nbsp; версия 0.4</span></header>
 <div class="layout"><section>
 <h1>Вселенная мемов</h1>
 <p>Девять соседей, пёс, кот и ворона. Выбери портрет или нажми ▶, чтобы послушать голос.</p>
-<div class="row"><h2>Актёрский состав</h2><select id="period" aria-label="Версия персонажей"><option value="ink">Рисованные · 2D</option><option value="original">Прежние · 3D</option></select></div>
+<div class="row"><h2>Постоянный состав</h2><strong>12 актёров · 2D</strong></div>
 <div class="row" style="margin-bottom:14px"><button id="playAll">▶ Все 12 голосов</button><span id="voiceStatus" role="status">Голосовые пробы · SpeechKit</span></div>
 <audio id="voice" preload="none"></audio>
 <div id="cast"></div>
@@ -114,20 +113,20 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 </aside></div>
 </main>
 <script>
-const portraits='../../output/imagegen/meme-', scenes='../../video/public/episodes/';
+const portraits='../../output/imagegen/meme-ink-v2/', scenes='../../video/public/episodes/';
 const roles=[
-['Скептик',portraits+'trio/01-diva.png','Каре, жемчуг и вздёрнутая бровь','Выслушивает сомнительную отговорку. Глаза уходят в сторону, одна бровь медленно поднимается.'],
-['Душа вечеринки',portraits+'trio/02-party.png','Колпак и седой хвост','Единственная ещё хочет танцевать. Дожидается тишины и расплывается в улыбке.'],
-['Сплетница',portraits+'trio/03-gossip.png','Бигуди и серьги-вишни','Делает вид, что не слушает. На главном слове поворачивается всем корпусом.'],
-['Невозмутимый',portraits+'men/01-moustache.png','Усы, жёсткий воротник и спокойный взгляд','Пока вокруг паника, следит за происходящим одними глазами.'],
-['Советчик',portraits+'men/02-smirk.png','Кок, золотой зуб и самоуверенная ухмылка','Берётся за ремонт. Когда всё пошло не так, улыбка держится ещё мгновение.'],
-['Паникёр',portraits+'men/03-panic.png','Очки и тревожный взгляд','Сначала проверяет собеседника, потом предмет в руках, потом снова собеседника.'],
-['Девушка',portraits+'pair/01-girl.png','Сиреневая футболка','Почти уснула. На первый стук приоткрывает один глаз, на второй уже смотрит в потолок.'],
-['Парень',portraits+'pair/02-guy.png','Зелёный свитер','Пытается сохранить лицо. Неловкая улыбка исчезает, когда пятка прижимает палец.'],
-['Батя',scenes+'night/dad.png','Лысина, тяжёлые веки и пышные усы','Храп слышит вся комната. У самого спящего на выдохе едва шевелятся усы.'],
-['Пёс',null,'Одно ухо торчком, другое висит','На звонок сначала встаёт ухо. Потом весь пёс исчезает за спиной курьера.'],
-['Кот',null,'Рыжая спина, светлая манишка','Сдвигает лапы ровно на середину подушки. Медленно прикрывает глаза.'],
-['Ворона',null,'Серые плечи и два пера на макушке','Наклоняет голову, выдерживает паузу и точь-в-точь повторяет звонок.']
+['Скептик',false,'Каре, жемчуг и вздёрнутая бровь','Выслушивает сомнительную отговорку. Глаза уходят в сторону, одна бровь медленно поднимается.'],
+['Душа вечеринки',false,'Колпак и седой хвост','Единственная ещё хочет танцевать. Дожидается тишины и расплывается в улыбке.'],
+['Сплетница',false,'Бигуди и серьги-вишни','Делает вид, что не слушает. На главном слове поворачивается всем корпусом.'],
+['Невозмутимый',false,'Усы, жёсткий воротник и спокойный взгляд','Пока вокруг паника, следит за происходящим одними глазами.'],
+['Советчик',false,'Кок, золотой зуб и самоуверенная ухмылка','Берётся за ремонт. Когда всё пошло не так, улыбка держится ещё мгновение.'],
+['Паникёр',false,'Очки и тревожный взгляд','Сначала проверяет собеседника, потом предмет в руках, потом снова собеседника.'],
+['Девушка',false,'Сиреневая футболка','Почти уснула. На первый стук приоткрывает один глаз, на второй уже смотрит в потолок.'],
+['Парень',false,'Зелёный свитер','Пытается сохранить лицо. Неловкая улыбка исчезает, когда пятка прижимает палец.'],
+['Батя',false,'Лысина, тяжёлые веки и пышные усы','Храп слышит вся комната. У самого спящего на выдохе едва шевелятся усы.'],
+['Пёс',true,'Одно ухо торчком, другое висит','На звонок сначала встаёт ухо. Потом весь пёс исчезает за спиной курьера.'],
+['Кот',true,'Рыжая спина, светлая манишка','Сдвигает лапы ровно на середину подушки. Медленно прикрывает глаза.'],
+['Ворона',true,'Серые плечи и два пера на макушке','Наклоняет голову, выдерживает паузу и точь-в-точь повторяет звонок.']
 ];
 const el=id=>document.getElementById(id);
 function missing(){el('notice').textContent='Для просмотра нужны папки output/imagegen и video/public/episodes на iMac.'}
@@ -245,9 +244,8 @@ el('playAll').onclick=()=>all?stopVoice():playVoice(0,true);
 function showCast(index){
 stopVoice();
 el('cast').replaceChildren();
-roles.forEach(([name,original,traits,action],i)=>{
- const ink=el('period').value==='ink'||!original;
- const src=ink?portraits+'ink-v2/'+num(i)+'.png':original;
+roles.forEach(([name,animal,traits,action],i)=>{
+ const src=portraits+num(i)+'.png';
  const [person,job,story,voice,tone]=castData[i];
  const card=document.createElement('div');card.className='castCard';
  const btn=document.createElement('button');btn.className='pick';
@@ -255,8 +253,8 @@ roles.forEach(([name,original,traits,action],i)=>{
  btn.onclick=()=>{
   if(current!==i&&current!==-1)stopVoice();
   for(const item of el('cast').querySelectorAll('.pick'))item.setAttribute('aria-pressed',String(item===btn));
-  el('actor').src=src;el('actor').alt=name;el('actor').classList.toggle('animal',!original);
-  el('download').href=src;el('download').download=num(i)+(ink?'-ink':'-original')+'.png';
+  el('actor').src=src;el('actor').alt=name;el('actor').classList.toggle('animal',animal);
+  el('download').href=src;el('download').download=num(i)+'-ink.png';
   el('profile').innerHTML='<small>'+num(i)+' · '+name+'</small><h2>'+person+'</h2><b>'+job+'</b><p>'+story+'</p><b>'+traits+'</b><p>'+action+'</p><p>Голос · '+voice+' — '+tone+'</p>';
  };
  const play=document.createElement('button');play.className='play';play.textContent='▶ Голос';
@@ -266,7 +264,6 @@ roles.forEach(([name,original,traits,action],i)=>{
 });
 el('cast').children[index].querySelector('.pick').click();
 }
-el('period').onchange=()=>showCast(Array.from(el('cast').querySelectorAll('.pick')).findIndex(b=>b.getAttribute('aria-pressed')==='true'));
 showCast(6);
 el('locationSelect').onchange=()=>el('room').src=scenes+el('locationSelect').value;
 el('locationSelect').onchange();
