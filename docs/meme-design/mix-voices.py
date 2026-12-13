@@ -1,6 +1,7 @@
 """Build the 12 local audition clips from the original SpeechKit WAVs using FFmpeg."""
 
 import os
+import neighbor_voice
 from pathlib import Path
 import subprocess
 import wave
@@ -10,7 +11,7 @@ FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 FILTERS = [
     "anull",
     "asetrate=23600,aresample=22050",
-    "acompressor=threshold=0.08:ratio=2",
+    "anull",
     "asetrate=21000,aresample=22050",
     "anull",  # 05 · Approved garage take, original pitch and timing.
     "asetrate=23900,aresample=22050",
@@ -40,17 +41,23 @@ PURR = (
 )
 
 
-def build():
+def build(only=None):
     dest = ROOT / "preview"
     dest.mkdir(exist_ok=True)
     for n, chain in enumerate(FILTERS, 1):
+        if only is not None and n != only:
+            continue
         if n == 6:
             chain = REPEAT + chain
         if n == 11:
             chain = "[0:a]" + chain + PURR
         filename = f"{n:02}.wav"
+        source = ROOT / filename
+        if n == 3:
+            source = ROOT / "03-low-processed.wav"
+            neighbor_voice.render(ROOT / "03-low.wav", source, cat=True)
         subprocess.run([
-            FFMPEG, "-v", "error", "-y", "-i", ROOT / filename,
+            FFMPEG, "-v", "error", "-y", "-i", source,
             "-filter_complex", chain + ",loudnorm=I=-17:TP=-1.5:LRA=8",
             "-ar", "24000", "-ac", "1", dest / filename,
         ], check=True)

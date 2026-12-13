@@ -193,8 +193,8 @@ const castData=[
   "Зоя Семёновна",
   "Консьержка",
   "Знает, кто к кому приехал, пока гость ещё ищет нужный подъезд.",
-  "marina",
-  "Заговорщический шёпот"
+  "jane",
+  "Низкий женский голос с прокуренной хрипотцой"
  ],
  [
   "Борис Львович",
@@ -279,7 +279,7 @@ function playVoice(i,sequence=false){
  b.textContent='■ Стоп'; b.classList.add('playing');
  el('voiceStatus').textContent=num(i)+' · '+castData[i][0];
  if(all)el('playAll').textContent='■ Остановить';
- player.src='../../output/audio/meme-cast-v1/preview/'+num(i)+'.wav';
+ player.src='../../output/audio/meme-cast-v1/preview/'+num(i)+'.wav'+(i===2?'?v=low-1':'');
  player.onended=()=>{if(serial!==id)return;if(all&&i+1<roles.length)playVoice(i+1,true);else stopVoice()};
  player.play().catch(()=>{if(serial===id)stopVoice('Не удалось открыть WAV на iMac')});
 }
