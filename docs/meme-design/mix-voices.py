@@ -7,12 +7,20 @@ import wave
 
 ROOT = Path(__file__).resolve().parents[2] / "output/audio/meme-cast-v1"
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
+# 05 · Rough, slightly drawn-out voice. Modulate the voiced sound before saturation.
+EDIK = (
+    "asetrate=21700,aresample=24000,atempo=0.92,highpass=f=76,"
+    "aeval='val(0)*(1+0.62*sin(2*PI*42*t+1.6*sin(28*t)+0.9*sin(67*t))"
+    "+0.19*sin(2*PI*33*t+1.3*sin(56*t))+0.09*(random(1)-0.5))',"
+    "equalizer=f=810:t=q:w=1:g=4,volume=5,asoftclip=type=tanh:threshold=0.67,"
+    "equalizer=f=2350:t=q:w=1.2:g=3,lowpass=f=6600"
+)
 FILTERS = [
     "anull",
     "asetrate=23600,aresample=22050",
     "acompressor=threshold=0.08:ratio=2",
     "asetrate=21000,aresample=22050",
-    "asetrate=22700,aresample=22050",
+    EDIK,
     "asetrate=23900,aresample=22050",
     "anull",
     "asetrate=23100,aresample=22050",
