@@ -28,7 +28,8 @@ def check(card, expected):
     block = re.split(r"(?m)^#{1,3} ", rounds[-1], maxsplit=1)[0]
     keys = ["Комплект SHA-256", "Наблюдения эмпата", "Критик-эмпат",
             "Наблюдения логика", "Критик-логик",
-            "Наблюдения перфекциониста анимации", "Критик-перфекционист анимации", "Итог"]
+            "Наблюдения перфекциониста анимации", "Критик-перфекционист анимации",
+            "Первые три секунды", "Удержание до развязки", "Критик-аналитик", "Итог"]
     fields = []
     for line in block.splitlines():
         key, sep, value = line.partition(" — ")
@@ -36,14 +37,25 @@ def check(card, expected):
             fields.append((key.removeprefix("- "), value.strip()))
     if [k for k, _ in fields] != keys:
         raise ValueError("Незавершённый раунд или нарушен порядок полей")
-    digest, empathy, first, logic, second, animation, third, result = [v for _, v in fields]
+    values = dict(fields)
+    digest = values["Комплект SHA-256"]
     if digest != expected:
         raise ValueError("Изменился комплект выпуска")
-    for notes in (empathy, logic, animation):
+    for notes in (values[key] for key in keys if key.startswith("Наблюдения ")):
         if not re.search(r"\b\d+:[0-5]\d\b", notes):
-            raise ValueError("Нужны наблюдения всех трёх критиков с таймкодами")
-    if first != "Можно выкладывать" or second != first or third != first or result != "Принято":
-        raise ValueError("Нет трёх положительных решений и итога «Принято»")
+            raise ValueError("Нужны наблюдения первых трёх критиков с таймкодами")
+    for key in ("Первые три секунды", "Удержание до развязки"):
+        note = values[key]
+        if not note.startswith("Да.") or not re.search(r"[а-яА-ЯёЁa-zA-Z]", note[3:]):
+            raise ValueError(f"{key} — требуется положительный ответ с обоснованием")
+        times = [int(m) * 60 + int(s) for m, s in re.findall(r"\b(\d+):([0-5]\d)\b", note)]
+        if not times or (key == "Первые три секунды" and times[0] > 3):
+            raise ValueError(f"{key} — проверь таймкод")
+        if key == "Удержание до развязки" and max(times) <= 3:
+            raise ValueError("Укажи наблюдение после первых трёх секунд")
+    votes = [values[key] for key in keys if key.startswith("Критик-")]
+    if votes != ["Можно выкладывать"] * 4 or values["Итог"] != "Принято":
+        raise ValueError("Нет четырёх положительных решений и итога «Принято»")
 
 
 def main():
