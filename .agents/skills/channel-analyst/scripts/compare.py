@@ -49,7 +49,8 @@ def compare(rows, skip_percent=False):
         cohort[link or mid] = metrics(row, skip_percent)
     result = {}
     for key, values in cohort.items():
-        result[key] = {}
+        skip = values["skip_pct"]
+        result[key] = {"recommend_rework_and_unpublish": None if skip is None else skip > 50}
         for name, value in values.items():
             peers = [r[name] for other, r in cohort.items()
                      if other != key and r[name] is not None]
