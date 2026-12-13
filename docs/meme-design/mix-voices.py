@@ -54,8 +54,8 @@ def build(only=None):
         filename = f"{n:02}.wav"
         source = ROOT / filename
         if n == 3:
-            source = ROOT / "03-low-processed.wav"
-            neighbor_voice.render(ROOT / "03-low.wav", source, cat=True)
+            source = ROOT / "03-strict-processed.wav"
+            neighbor_voice.render(ROOT / "03-strict.wav", source)
         subprocess.run([
             FFMPEG, "-v", "error", "-y", "-i", source,
             "-filter_complex", chain + ",loudnorm=I=-17:TP=-1.5:LRA=8",
