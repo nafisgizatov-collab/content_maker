@@ -32,6 +32,7 @@ def check(card, expected):
             "Наблюдения звукорежиссёра", "Video Understanding", "Звукорежиссёр",
             "Наблюдения ответственного за движимые объекты", "Кадров в экспорте",
             "Проверены кадры", "Слои и фазы", "Полутени", "Ответственный за движимые объекты",
+            "Наблюдения художника-постановщика", "Безопасные зоны Reels", "Критик-художник-постановщик",
             "Первые три секунды", "Удержание до развязки", "Критик-аналитик", "Итог"]
     fields = []
     for line in block.splitlines():
@@ -46,7 +47,7 @@ def check(card, expected):
         raise ValueError("Изменился комплект выпуска")
     for notes in (values[key] for key in keys if key.startswith("Наблюдения ") or key == "Полутени"):
         if not re.search(r"\b\d+:[0-5]\d\b", notes):
-            raise ValueError("Нужны наблюдения первых пяти ролей с таймкодами")
+            raise ValueError("Нужны наблюдения первых шести ролей с таймкодами")
     for key in ("Первые три секунды", "Удержание до развязки"):
         note = values[key]
         if not note.startswith("Да.") or not re.search(r"[а-яА-ЯёЁa-zA-Z]", note[3:]):
@@ -58,12 +59,16 @@ def check(card, expected):
             raise ValueError("Укажи наблюдение после первых трёх секунд")
     if values["Video Understanding"] != "Проверены видео и звук":
         raise ValueError("Не завершён просмотр Video Understanding со звуком")
+    if values["Безопасные зоны Reels"] != "Проверены":
+        raise ValueError("Не проверены безопасные зоны Reels")
+    if not re.search(r"[а-яА-ЯёЁa-zA-Z]", values["Наблюдения художника-постановщика"]):
+        raise ValueError("Опиши постановку кадра")
     count = int(values["Кадров в экспорте"])
     if count < 1 or values["Проверены кадры"] != f"0–{count-1}" or values["Слои и фазы"] != "Проверены":
         raise ValueError("Не подтверждена проверка всех кадров, слоёв и фаз")
     votes = [values[key] for key in keys if key.startswith("Критик-") or key in ("Звукорежиссёр", "Ответственный за движимые объекты")]
-    if votes != ["Можно выкладывать"] * 6 or values["Итог"] != "Принято":
-        raise ValueError("Нет шести положительных решений и итога «Принято»")
+    if votes != ["Можно выкладывать"] * 7 or values["Итог"] != "Принято":
+        raise ValueError("Нет семи положительных решений и итога «Принято»")
 
 
 def main():
