@@ -28,7 +28,7 @@ const cast=require('./cast.cjs').map(([name,role,story,look,motion,frames,sheet]
  if(sheet){
   card.id=sheet.id;
   card.sheet='data:image/png;base64,'+fs.readFileSync(path.join(dir,sheet.file)).toString('base64');
-  card.frames.unshift(...['Оба сезона','Лето','Зима'].map((label,index)=>({label,view:['both','summer','winter'][index]})));
+  card.frames.unshift(...sheet.labels.map((label,index)=>({label,view:['both','left','right'][index]})));
  }
  return card;
 });
