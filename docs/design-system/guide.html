@@ -127,6 +127,7 @@ $('save').onclick=()=>{const a=document.createElement('a');a.href=raw.toDataURL(
 $('upload').onchange=async e=>{const f=e.target.files[0];if(!f)return;let im=new Image();im.src=URL.createObjectURL(f);try{await im.decode();custom=im;paint()}catch{$('notice').textContent='Файл не открылся. Выберите JPG или PNG.'}finally{URL.revokeObjectURL(im.src)}};
 for(let id of ['guide','words'])$(id).oninput=paint;
 let tasks=['В речи, титрах, обложке и подписи нет имён. Профиль — @ai.cherdak.','Сверили героев с листом поз.','Фон отделён. Волосы и заколка следуют за головой.','Проверили руки, реквизит, направление света и тени.','Посмотрели без звука. Поворот сюжета понятен.','Послушали в наушниках и на телефоне.','Обложка читается во всех трёх форматах и сохраняет интригу.','Проверили права, профиль, разрешение на публикацию и финальный файл.'];
+tasks.splice(2,0,'Каждый новый персонаж есть в альбоме «Герои». Карточки сверены с готовой серией.');
 function count(){$('count').textContent='Проверено '+document.querySelectorAll('#list :checked').length+' из '+tasks.length}
 tasks.forEach(s=>{let l=document.createElement('label');l.innerHTML='<input type="checkbox"> <span>'+s+'</span>';$('list').append(l)});$('list').onchange=count;$('reset').onclick=()=>{document.querySelectorAll('#list input').forEach(x=>x.checked=false);count()};count();
 window.addEventListener('load',()=>{
