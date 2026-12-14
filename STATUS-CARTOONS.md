@@ -7,7 +7,7 @@
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
 | 18 | [С этой стороны](docs/winter-ideas-2026-12-14.md) | — | Следующая в очереди | — | — |
-| 17 | [Мам, ты где?](docs/ep-17.md) | v6 | Ждёт отзыва Нафиса. Не публиковать | — | — |
+| 17 | [Мам, ты где?](docs/ep-17.md) | v8 | Ждёт отзыва Нафиса. Не публиковать | — | — |
 | 16 | [До завтра](docs/ep-16.md) | v6 | Опубликовано | 2026-12-14 16:12 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7UQoSB9Le/) |
 | 15 | [До дома](docs/ep-15.md) | v38 | Опубликовано | 2026-12-14 14:01 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7FQcfhUTy/) |
 | 14 | [Пиковая дама](docs/ep-14.md) | v2 | Опубликовано | 2026-12-13 23:21 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg5gqXJB6fS/) |
