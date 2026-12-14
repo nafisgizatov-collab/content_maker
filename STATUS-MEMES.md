@@ -7,7 +7,7 @@
 | № | Мем и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
 | М-015 | [«Абсолютно любой кот»](docs/meme-design/cat08.md) | cat08 · v1 | Ждёт просмотра автором | — | — |
-| М-014 | [«Когда режешь редиску»](docs/meme-design/radish.md) | radish · v1 | Ждёт просмотра автором | — | — |
+| М-014 | [«Когда режешь редиску»](docs/meme-design/radish.md) | radish · v1 | Опубликовано | 2026-12-14 20:17 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7wSy1NMuK/) |
 | М-012 | [«Собеседование»](docs/meme-design/interview08.md) | interview08 · v1 | Опубликовано | 2026-12-14 19:10 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7otELtjOa/) |
 | М-010 | [«Сам себе светильник»](docs/meme-design/light.md) | light · v1-soft | Опубликовано | 2026-12-14 16:52 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7Y5FJNDat/) |
 | М-009 | [А мы живём вон там?](docs/meme-design/ride.md) | ride-taxi · v2 | Опубликовано | 2026-12-14 16:05 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7TjY6NGVI/) |
@@ -36,3 +36,4 @@
 - 14 декабря 2026 года, 19:10 по Уфе — М-012 · [«Собеседование»](docs/meme-design/interview08.md) v1. Опубликован один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7otELtjOa/) в @cherdak_memov. Ссылка и подпись проверены в профиле. Далее — замеры через 24, 72 и 168 часов.
 - 14 декабря 2026 года — М-014 · [«Когда режешь редиску»](docs/meme-design/radish.md) v1. Лера режет редиску, Батон ловит ломтик. Исходная звуковая дорожка сохранена. Далее — просмотр автором.
 - 14 декабря 2026 года — М-015 · [«Абсолютно любой кот»](docs/meme-design/cat08.md) v1. Батон просится обратно, сбрасывает кружку и добирается до печенья. Исходная звуковая дорожка сохранена. Далее — просмотр автором.
+- 14 декабря 2026 года, 20:17 по Уфе — М-014 · [«Когда режешь редиску»](docs/meme-design/radish.md) v1. Опубликован один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7wSy1NMuK/) в @cherdak_memov. Ссылка и подпись проверены в профиле. Далее — замеры через 24, 72 и 168 часов.
