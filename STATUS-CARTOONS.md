@@ -25,6 +25,12 @@
 | 2 | [Последний раз](docs/zi-01.md) | — | В архиве с 13.12.2026, доработка на паузе | 2026-12-12 | [До архива](https://www.instagram.com/ai.cherdak/reel/Dg2J0nhhjZM/) |
 | 1 | [Не моя рука](docs/da-01.md) | SilentBreath | Опубликовано | 2026-12-12 14:06 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg18WnohWRb/) |
 
+## TikTok · @ai.cherdak
+
+| № | Версия | Выход по Уфе | Состояние | Ссылка |
+|---|---|---|---|---|
+| 1 | SilentBreath | 2026-12-14 23:07 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719222805908212999) |
+
 ## История изменений
 
 - 2026-12-12 · № 4 вышел повторно. [Первая ссылка](https://www.instagram.com/ai.cherdak/reel/Dg2Q9YuBwNB/) оставлена для истории. В таблице приведён действующий Reels.
