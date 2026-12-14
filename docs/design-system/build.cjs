@@ -13,7 +13,8 @@ const episodes=[
  ['batch/MG-01-v5-glasses','Тихо, запись!'],['batch/EP06-release/EP06-v3','Секрет на последней'],
  ['batch/EP07-v4','Это моя?'],['batch/EP08-v6','Обмен без сдачи'],['batch/EP09-v17','Пять минут!'],
  ['batch/EP10-v7','Почти полная'],['batch/EP11-v2','Мы спим!'],['batch/EP12-v4','До весны!'],
- ['batch/EP13-v10','Одна такая'],['batch/EP14-v2','Пиковая дама'],['batch/EP15-v31','До дома']
+ ['batch/EP13-v10','Одна такая'],['batch/EP14-v2','Пиковая дама'],['batch/EP15-v31','До дома'],
+ ['batch/EP16-v6','До завтра'],['batch/EP17-v6','Мам, ты где?']
 ];
 function portrait([ep,time,x,y,size,label]){
  const [file,title]=episodes[ep-1];
