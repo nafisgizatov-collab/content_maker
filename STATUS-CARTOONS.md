@@ -29,6 +29,13 @@
 
 | № | Версия | Выход по Уфе | Состояние | Ссылка |
 |---|---|---|---|---|
+| 3 | ZI-02-voiced | 2026-12-14 23:33 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229563825392914) |
+| 13 | v10 | 2026-12-14 23:32 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229282035256594) |
+| 12 | v4 | 2026-12-14 23:31 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229162178825479) |
+| 16 | v6 | 2026-12-14 23:31 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229009497754898) |
+| 15 | v38 | 2026-12-14 23:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719228871266094388) |
+| 9 | v17 | 2026-12-14 23:29 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719228598879636744) |
+| 11 | v2 | 2026-12-14 23:29 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719228477651619080) |
 | 14 | v2 | 2026-12-14 23:20 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719226304242928903) |
 | 1 | SilentBreath | 2026-12-14 23:07 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719222805908212999) |
 
