@@ -4,6 +4,8 @@
 
 ## Текущий этап
 
+В профиле [@cherdak_memov](https://www.instagram.com/cherdak_memov/) установлена аватарка с вороной на жёлтом фоне.
+
 В [приёмке](.agents/skills/release-review/SKILL.md) теперь семь ролей. В следующей серии проверь постановку на пробном плане и заполни [новый шаблон](docs/design-system/episode.md) на финальном экспорте.
 
 М-010 · [«Сам себе светильник»](docs/meme-design/light.md) v1-soft опубликован в @cherdak_memov 14 декабря в 16:52 по Уфе. [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7Y5FJNDat/). Далее — первый замер через сутки.
@@ -123,6 +125,8 @@
 Для мемов отобрана [вторая десятка Reels](docs/second-reels.md). [Монтаж десяти роликов](docs/memes-b.md) завершён. Далее — просмотр автором.
 
 ## Решения
+
+- **Одобрено** — 14 декабря 2026 года автор выбрал вариант № 1 для аватарки @cherdak_memov, ворону из [актёрского состава](docs/meme-design/README.md) крупным планом.
 
 - 14.12.2026 · **Одобрено** Нафисом. Включить художника-постановщика в автономную приёмку и адаптировать визуальную проверку из [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill).
 
@@ -900,3 +904,4 @@ Instagram подтвердил [публикацию](https://www.instagram.com/
 
 - 14.12.2026 · В [приёмку](.agents/skills/release-review/SKILL.md) добавлен художник-постановщик перед аналитиком. Обновлены карточка и [проверка семи решений](.agents/skills/release-review/scripts/check.py). Семь тестов на карточках прошли. Следующий шаг — сверить композицию и зоны интерфейса на ближайшем выпуске.
 - 14 декабря 2026 года, 16:52 по Уфе — М-010 · [«Сам себе светильник»](docs/meme-design/light.md) v1-soft. Автор вернулся к исходной озвучке. Вышел один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7Y5FJNDat/) в @cherdak_memov. Проверены ссылка и подпись. Далее — замеры через 24, 72 и 168 часов.
+- 14 декабря 2026 года — для [@cherdak_memov](https://www.instagram.com/cherdak_memov/) в ImageGen подготовлено пять аватарок. По поручению автора установлена ворона. Instagram подтвердил замену, проверена круглая миниатюра. Исходник на iMac — `output/imagegen/avatars-01/01-crow.png`. Работа с аватаркой завершена.
