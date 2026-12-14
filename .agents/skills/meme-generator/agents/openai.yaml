@@ -1,0 +1,4 @@
+interface:
+  display_name: "Генератор мемов"
+  short_description: "Готовые пятисекундные сценарии для @cherdak_memov"
+  default_prompt: "Используй $meme-generator и выбери из библиотеки один готовый мем для @cherdak_memov."
