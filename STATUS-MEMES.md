@@ -6,6 +6,7 @@
 
 | № | Мем и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| М-009 | [А мы живём вон там?](docs/meme-design/ride.md) | ride-final | Ждёт просмотра автором | — | — |
 | М-008 | [Когда в три ночи дома слишком тихо](docs/meme-design/silence.md) | v3 | Ждёт просмотра автором | — | — |
 | М-007 | [Мама зависла](docs/meme-design/objections.md) | v1 | Опубликовано | 2026-12-14 02:17 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg50uk2tNlD/) |
 | М-006 | Английский в поликлинике | — | Опубликовано | 2026-12-14 01:58 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5ymFptzhb/) |
