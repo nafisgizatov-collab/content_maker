@@ -23,8 +23,15 @@ function portrait([ep,time,x,y,size,label]){
  if(!data.length)throw Error('Нет кадра '+file+' на '+time+' с');
  return {ep,title,time,label,src:'data:image/jpeg;base64,'+data.toString('base64')};
 }
-const cast=require('./cast.cjs').map(([name,role,story,look,motion,frames])=>
- ({name,role,story,look,motion,frames:frames.map(portrait)}));
+const cast=require('./cast.cjs').map(([name,role,story,look,motion,frames,sheet])=>{
+ const card={name,role,story,look,motion,frames:frames.map(portrait)};
+ if(sheet){
+  card.id=sheet.id;
+  card.sheet='data:image/png;base64,'+fs.readFileSync(path.join(dir,sheet.file)).toString('base64');
+  card.frames.unshift(...['Оба сезона','Лето','Зима'].map((label,index)=>({label,view:['both','summer','winter'][index]})));
+ }
+ return card;
+});
 const html=fs.readFileSync(path.join(__dirname,'guide.html'),'utf8')
  .replace(/<script id="open-album">.*?<\/script>/,'')
  .replace('/*CAST*/[]',()=>JSON.stringify(cast))

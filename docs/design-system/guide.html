@@ -10,6 +10,11 @@
 #cast .pair{align-items:start;gap:0 5%}
 #cast figure{margin:auto;width:100%;max-width:436px}
 #cast #faces{border-radius:48% 48% 5px 5px;aspect-ratio:1}
+#cast #faces[data-view]{border-radius:12px;object-fit:cover}
+#cast #faces[data-view="summer"],#cast #faces[data-view="winter"]{aspect-ratio:1/2;width:50%;object-position:left}
+#cast #faces[data-view="winter"]{object-position:right}
+.lineup .sketch{display:block;width:62px;height:62px;border-radius:50%;overflow:hidden}
+.lineup .sketch img{width:100%;height:100%;border-radius:0;transform-origin:0 0;transform:scale(3.4) translate(-11%,0)}
 #cast figcaption{text-align:center;margin:12px 0;font:italic 17px Georgia,serif;color:#75442c}
 #cast h3{font-size:clamp(30px,4vw,47px)}
 #cast p{margin:8px 0 15px}
@@ -23,7 +28,7 @@
  #cast .lineup button{flex:0 0 98px;scroll-snap-align:start;font-size:13px}
  #cast .pair{gap:10px}
  #cast figure{max-width:305px}
- #cast .lineup img{width:54px;height:54px}
+ #cast .lineup img,#cast .lineup .sketch{width:54px;height:54px}
  #cast figcaption{font-size:15px}
 }
 </style>
@@ -73,8 +78,10 @@ function selectActor(i){
  tabs('shots',c.frames.map(f=>f.label),j=>{
   const f=c.frames[j];
   $('faces').alt=c.name+' · '+f.label;
-  $('faces').src=f.src;
-  $('scene').textContent='№ '+f.ep+' · «'+f.title+'» · '+String(f.time).replace('.',',')+' с';
+  if(f.view) $('faces').dataset.view=f.view;
+  else delete $('faces').dataset.view;
+  $('faces').src=f.src||c.sheet;
+  $('scene').textContent=f.view?'Лист персонажа · '+f.label:'№ '+f.ep+' · «'+f.title+'» · '+String(f.time).replace('.',',')+' с';
  });
  $('shots').hidden=c.frames.length===1;
  $('shots').style.display=c.frames.length===1?'none':'';
@@ -82,13 +89,21 @@ function selectActor(i){
 tabs('people',cast.map(c=>c.name),selectActor);
 [...$('people').children].forEach((b,i)=>{
  const thumb=new Image();
- thumb.src=cast[i].frames[0].src;thumb.alt='';
- b.prepend(thumb);
+ thumb.src=cast[i].sheet||cast[i].frames[0].src;thumb.alt='';
+ if(cast[i].sheet){
+  const wrap=document.createElement('span');wrap.className='sketch';wrap.append(thumb);b.prepend(wrap);
+ }else b.prepend(thumb);
  b.addEventListener('click',()=>{
   const bar=$('people');
   if(bar.scrollWidth>bar.clientWidth)bar.scrollLeft+=b.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-b.offsetWidth)/2;
  });
 });
+function openCharacter(){
+ const i=cast.findIndex(c=>c.id && location.hash==='#cast-'+c.id);
+ if(i>=0){$('people').children[i].click();$('people').scrollIntoView({behavior:'instant',block:'start'});}
+}
+window.addEventListener('load',openCharacter);
+window.addEventListener('hashchange',openCharacter);
 const labels=['Бумага','Контур','Кожа','Футболка','Шерсть','Фонарик','Цветок','Листва','Небо','Сумерки','Ночь','Дерево'];
 Object.values(T.color).forEach((v,i)=>{let b=document.createElement('button');b.className='chip';b.innerHTML='<span style="background:'+v+'"></span><b>'+labels[i]+'</b><code>'+v+'</code>';b.onclick=async()=>{try{await navigator.clipboard.writeText(v);$('msg').textContent='Скопировано · '+v}catch{$('msg').textContent='Выделите и скопируйте код '+v;window.getSelection().selectAllChildren(b.lastChild)}};$('colors').append(b)});
 tabs('light',['Фон','Готовый кадр'],i=>{$('room').classList.toggle('hide',!!i);$('still').classList.toggle('hide',!i);$('lightText').textContent=i?'Левый фонарь освещает подругу снизу. Рассказчица получает слабый отсвет. Луч в её руке идёт вниз и влево, складка отсекает часть света.':'Стропила, окно и пол остаются на месте. Для общего плана пилота заготовлена основа с одеялом. Движение ткани ограничено маской.'});
