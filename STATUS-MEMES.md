@@ -6,7 +6,7 @@
 
 | № | Мем и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
-| М-019 | [«Та самая, которая не может пройти мимо собак»](docs/meme-design/pair19.md) | pair19 · v1 | Ждёт просмотра автором | — | — |
+| М-019 | [«Та самая, которая не может пройти мимо собак»](docs/meme-design/pair19.md) | pair19 · v1 | Опубликовано | 2026-12-14 22:22 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7-oJJNyJM/) |
 | М-017 | [«Двойные стандарты»](docs/meme-design/double17.md) | double17 · v1 | Опубликовано | 2026-12-14 21:48 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg76wS-tO4X/) |
 | М-015 | [«Абсолютно любой кот»](docs/meme-design/cat08.md) | cat08 · v1 | Опубликовано | 2026-12-14 20:24 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7xEEMtOCV/) |
 | М-014 | [«Когда режешь редиску»](docs/meme-design/radish.md) | radish · v1 | Опубликовано | 2026-12-14 20:17 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7wSy1NMuK/) |
@@ -43,3 +43,4 @@
 - 14 декабря 2026 года — М-017 · [«Двойные стандарты»](docs/meme-design/double17.md) v1. В купе попутчицы обсуждают, как устроились дочь и сын. Исходная звуковая дорожка сохранена. Далее — просмотр автором.
 - 14 декабря 2026 года, 21:48 по Уфе — М-017 · [«Двойные стандарты»](docs/meme-design/double17.md) v1. Опубликован один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg76wS-tO4X/) в @cherdak_memov. Ссылка и подпись проверены в профиле. Далее — замеры через 24, 72 и 168 часов.
 - 14 декабря 2026 года — М-019 · [«Та самая, которая не может пройти мимо собак»](docs/meme-design/pair19.md) v1. Подруга пытается рассказать историю, но каждый раз мимо бежит собака. Исходная звуковая дорожка сохранена. Далее — просмотр автором.
+- 14 декабря 2026 года, 22:22 по Уфе — М-019 · [«Та самая, которая не может пройти мимо собак»](docs/meme-design/pair19.md) v1. Опубликован один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7-oJJNyJM/) в @cherdak_memov. Ссылка и подпись проверены в профиле. Далее — замеры через 24, 72 и 168 часов.
