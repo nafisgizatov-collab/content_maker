@@ -29,6 +29,9 @@ def check(card, expected):
     keys = ["Комплект SHA-256", "Наблюдения эмпата", "Критик-эмпат",
             "Наблюдения логика", "Критик-логик",
             "Наблюдения перфекциониста анимации", "Критик-перфекционист анимации",
+            "Наблюдения звукорежиссёра", "Video Understanding", "Звукорежиссёр",
+            "Наблюдения ответственного за движимые объекты", "Кадров в экспорте",
+            "Проверены кадры", "Слои и фазы", "Полутени", "Ответственный за движимые объекты",
             "Первые три секунды", "Удержание до развязки", "Критик-аналитик", "Итог"]
     fields = []
     for line in block.splitlines():
@@ -41,9 +44,9 @@ def check(card, expected):
     digest = values["Комплект SHA-256"]
     if digest != expected:
         raise ValueError("Изменился комплект выпуска")
-    for notes in (values[key] for key in keys if key.startswith("Наблюдения ")):
+    for notes in (values[key] for key in keys if key.startswith("Наблюдения ") or key == "Полутени"):
         if not re.search(r"\b\d+:[0-5]\d\b", notes):
-            raise ValueError("Нужны наблюдения первых трёх критиков с таймкодами")
+            raise ValueError("Нужны наблюдения первых пяти ролей с таймкодами")
     for key in ("Первые три секунды", "Удержание до развязки"):
         note = values[key]
         if not note.startswith("Да.") or not re.search(r"[а-яА-ЯёЁa-zA-Z]", note[3:]):
@@ -53,9 +56,14 @@ def check(card, expected):
             raise ValueError(f"{key} — проверь таймкод")
         if key == "Удержание до развязки" and max(times) <= 3:
             raise ValueError("Укажи наблюдение после первых трёх секунд")
-    votes = [values[key] for key in keys if key.startswith("Критик-")]
-    if votes != ["Можно выкладывать"] * 4 or values["Итог"] != "Принято":
-        raise ValueError("Нет четырёх положительных решений и итога «Принято»")
+    if values["Video Understanding"] != "Проверены видео и звук":
+        raise ValueError("Не завершён просмотр Video Understanding со звуком")
+    count = int(values["Кадров в экспорте"])
+    if count < 1 or values["Проверены кадры"] != f"0–{count-1}" or values["Слои и фазы"] != "Проверены":
+        raise ValueError("Не подтверждена проверка всех кадров, слоёв и фаз")
+    votes = [values[key] for key in keys if key.startswith("Критик-") or key in ("Звукорежиссёр", "Ответственный за движимые объекты")]
+    if votes != ["Можно выкладывать"] * 6 or values["Итог"] != "Принято":
+        raise ValueError("Нет шести положительных решений и итога «Принято»")
 
 
 def main():
