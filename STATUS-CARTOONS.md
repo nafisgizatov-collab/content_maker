@@ -1,0 +1,30 @@
+# Мультфильмы · [@ai.cherdak](https://www.instagram.com/ai.cherdak/)
+
+[Общий статус](STATUS.md) · [Мемы](STATUS-MEMES.md) · [Правила обновления](AGENTS.md#реестры-выпусков)
+
+Рабочее место — Windows. Время выхода по Уфе (UTC+5). Номер серии сохраняется при доработке. Прочерк означает, что сведения не подтверждены.
+
+| № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
+|---|---|---|---|---|---|
+| 16 | [До завтра](docs/ep-16.md) | v4 | Ждёт просмотра и повторной приёмки. Публикация не разрешена | — | — |
+| 15 | [До дома](docs/ep-15.md) | v38 | Опубликовано | 2026-12-14 14:01 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7FQcfhUTy/) |
+| 14 | [Пиковая дама](docs/ep-14.md) | v2 | Опубликовано | 2026-12-13 23:21 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg5gqXJB6fS/) |
+| 13 | [Одна такая](docs/ep-13.md) | v10 | Опубликовано | 2026-12-13 17:30 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg44Ww_hXMI/) |
+| 12 | [До весны!](docs/ep-12.md) | v4 | Опубликовано | 2026-12-13 14:22 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg4i3nkhWUJ/) |
+| 11 | [Мы спим!](docs/ep-11.md) | v2 | Опубликовано | 2026-12-13 13:22 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg4cGztB7N7/) |
+| 10 | [Почти полная](docs/ep-10.md) | v7 | Опубликовано | 2026-12-13 12:37 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg4W0DChGsQ/) |
+| 9 | [Пять минут!](docs/ep-09.md) | v17 | Опубликовано | 2026-12-13 11:10 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg4MxNThzXH/) |
+| 8 | [Обмен без сдачи](docs/ep-08.md) | v6 | Опубликовано | 2026-12-13 08:37 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg37cAihB1L/) |
+| 7 | [Это моя?](docs/ep-07.md) | v4 | Опубликовано | 2026-12-13 01:01 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg3HOb0BXZD/) |
+| 6 | [Секрет на последней](docs/ep-06.md) | v3 | Опубликовано | 2026-12-13 00:15 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg3B7_wh7Jr/) |
+| 5 | [Тихо, запись!](docs/mg-01.md) | v5 | В архиве с 13.12.2026, доработка на паузе | 2026-12-12 | [До архива](https://www.instagram.com/ai.cherdak/reel/Dg2u9XHhsAZ/) |
+| 4 | [Ещё пять минуточек](docs/zi-03.md) | v2 | Опубликовано | 2026-12-12 17:37 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg2UehHBCj_/) |
+| 3 | [Не стирай!](docs/zi-02.md) | — | Опубликовано | 2026-12-12 16:44 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg2OYvDhm6W/) |
+| 2 | [Последний раз](docs/zi-01.md) | — | В архиве с 13.12.2026, доработка на паузе | 2026-12-12 | [До архива](https://www.instagram.com/ai.cherdak/reel/Dg2J0nhhjZM/) |
+| 1 | [Не моя рука](docs/da-01.md) | SilentBreath | Опубликовано | 2026-12-12 14:06 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg18WnohWRb/) |
+
+## История изменений
+
+- 2026-12-12 · № 4 вышел повторно. [Первая ссылка](https://www.instagram.com/ai.cherdak/reel/Dg2Q9YuBwNB/) оставлена для истории. В таблице приведён действующий Reels.
+- 2026-12-13 · № 2 и № 5 отправлены в архив с телефона по сообщению Нафиса. Не возвращать без отдельного поручения.
+- 2026-12-14 · Сверены карточки серий и ссылки Instagram через Windsor. Для № 15 указано фактическое время выхода v38, запланированное время было 14:00.

@@ -1,0 +1,24 @@
+# Мемы · [@cherdak_memov](https://www.instagram.com/cherdak_memov/)
+
+[Общий статус](STATUS.md) · [Мультфильмы](STATUS-CARTOONS.md) · [Правила обновления](AGENTS.md#реестры-выпусков)
+
+Рабочее место — iMac. Время выхода по Уфе (UTC+5). М-номер — постоянный идентификатор выпуска в этом реестре. Прочерк означает, что сведения не подтверждены. Для роликов без карточек даны рабочие обозначения.
+
+| № | Мем и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
+|---|---|---|---|---|---|
+| М-008 | [Когда в три ночи дома слишком тихо](docs/meme-design/silence.md) | v3 | Ждёт просмотра автором | — | — |
+| М-007 | [Мама зависла](docs/meme-design/objections.md) | v1 | Опубликовано | 2026-12-14 02:17 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg50uk2tNlD/) |
+| М-006 | Английский в поликлинике | — | Опубликовано | 2026-12-14 01:58 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5ymFptzhb/) |
+| М-005 | [Обед с собой](docs/meme-design/lunch.md) | v2 | Опубликовано | 2026-12-14 01:53 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5yDqjNCWo/) |
+| М-004 | Ковёр во дворе | — | Опубликовано | 2026-12-14 01:43 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5w3kLNx2F/) |
+| М-003 | [Всё слышно](docs/meme-design/walls.md) | v3 | Опубликовано | 2026-12-14 01:13 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5tavntrxE/) |
+| М-002 | [Сел и поехал](docs/meme-design/garage.md) | v2 | Опубликовано | 2026-12-14 00:12 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg5mauqtug9/) |
+| М-001 | Ролик без подписи | — | Опубликовано | 2026-12-13 18:08 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg482onN-n3/) |
+
+## До разделения каналов
+
+Эти публикации выходили в @ai.cherdak. При сверке 14 декабря в выдаче старого профиля остаётся [«Тахикардия у подушки»](https://www.instagram.com/ai.cherdak/reel/Dg2_IUIBS9C/). Другие ранее зафиксированные ссылки — [самолёт](https://www.instagram.com/ai.cherdak/reel/Dg3QAO7hCQJ/), [декабрь](https://www.instagram.com/ai.cherdak/reel/Dg3NpXuhMMR/), [шампунь](https://www.instagram.com/ai.cherdak/reel/Dg3Mb9rhGXz/), [часы](https://www.instagram.com/ai.cherdak/reel/Dg3KUckh335/) и [шнурки](https://www.instagram.com/ai.cherdak/reel/Dg3BBaPhjy8/). Перенос или архивирование требуют отдельного подтверждения.
+
+## История изменений
+
+- 2026-12-14 · Сверены семь Reels профиля через Windsor. У М-001, М-004 и М-006 не найдены отдельные карточки. М-001 без подписи в выдаче. М-004 и М-006 обозначены по содержанию подписей.
