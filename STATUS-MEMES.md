@@ -6,7 +6,7 @@
 
 | № | Мем и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
-| М-012 | [«Собеседование»](docs/meme-design/interview08.md) | interview08 · v1 | Ждёт просмотра автором | — | — |
+| М-012 | [«Собеседование»](docs/meme-design/interview08.md) | interview08 · v1 | Опубликовано | 2026-12-14 19:10 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7otELtjOa/) |
 | М-010 | [«Сам себе светильник»](docs/meme-design/light.md) | light · v1-soft | Опубликовано | 2026-12-14 16:52 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7Y5FJNDat/) |
 | М-009 | [А мы живём вон там?](docs/meme-design/ride.md) | ride-taxi · v2 | Опубликовано | 2026-12-14 16:05 | [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7TjY6NGVI/) |
 | М-008 | [Когда в три ночи дома слишком тихо](docs/meme-design/silence.md) | v3 | Ждёт просмотра автором | — | — |
@@ -31,3 +31,4 @@
 - 14 декабря 2026 года — М-010, новая озвучка героя № 09 с финалом «Офигеть!». Версия 2 ждёт просмотра.
 - 14 декабря 2026 года, 16:52 по Уфе — М-010 · [«Сам себе светильник»](docs/meme-design/light.md) v1-soft. Автор вернулся к исходной озвучке. Вышел один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7Y5FJNDat/) в @cherdak_memov. Проверены ссылка и подпись. Далее — замеры через 24, 72 и 168 часов.
 - 14 декабря 2026 года — М-012 · [«Собеседование»](docs/meme-design/interview08.md) v1. Соискатель № 08, собеседующая № 07. Собран и проверен ролик с ответом «В Челябинской». Далее — просмотр автором.
+- 14 декабря 2026 года, 19:10 по Уфе — М-012 · [«Собеседование»](docs/meme-design/interview08.md) v1. Опубликован один [Reels](https://www.instagram.com/cherdak_memov/reel/Dg7otELtjOa/) в @cherdak_memov. Ссылка и подпись проверены в профиле. Далее — замеры через 24, 72 и 168 часов.
