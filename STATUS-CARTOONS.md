@@ -7,7 +7,7 @@
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
 | 18 | [С этой стороны](docs/winter-ideas-2026-12-14.md) | — | Следующая в очереди | — | — |
-| 17 | [А можно я последняя?](docs/ep-17.md) | v18 | Ждёт отзыва Нафиса. Не публиковать | — | — |
+| 17 | [А можно я последняя?](docs/ep-17.md) | v23 | Опубликовано | 2026-12-15 01:44 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg8VxO4BMVE/) |
 | 16 | [До завтра](docs/ep-16.md) | v6 | Опубликовано | 2026-12-14 16:12 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7UQoSB9Le/) |
 | 15 | [До дома](docs/ep-15.md) | v38 | Опубликовано | 2026-12-14 14:01 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7FQcfhUTy/) |
 | 14 | [Пиковая дама](docs/ep-14.md) | v2 | Опубликовано | 2026-12-13 23:21 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg5gqXJB6fS/) |
@@ -29,6 +29,7 @@
 
 | № | Версия | Выход по Уфе | Состояние | Ссылка |
 |---|---|---|---|---|
+| 17 | v23 | 2026-12-15 01:48 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719264458824060168) |
 | 3 | ZI-02-voiced | 2026-12-14 23:33 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229563825392914) |
 | 13 | v10 | 2026-12-14 23:32 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229282035256594) |
 | 12 | v4 | 2026-12-14 23:31 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719229162178825479) |
