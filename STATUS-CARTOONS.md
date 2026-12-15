@@ -6,7 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
-| 18 | [С этой стороны](docs/winter-ideas-2026-12-14.md) | — | Следующая в очереди | — | — |
+| 18 | [С этой стороны](docs/ep-18.md) | v14 | Опубликовано | 2026-12-15 09:24 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9KWh4hXab/) |
 | 17 | [А можно я последняя?](docs/ep-17.md) | v23 | Опубликовано | 2026-12-15 01:44 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg8VxO4BMVE/) |
 | 16 | [До завтра](docs/ep-16.md) | v6 | Опубликовано | 2026-12-14 16:12 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7UQoSB9Le/) |
 | 15 | [До дома](docs/ep-15.md) | v38 | Опубликовано | 2026-12-14 14:01 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg7FQcfhUTy/) |
