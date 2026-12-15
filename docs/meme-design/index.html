@@ -308,7 +308,7 @@ roles.forEach(([name,animal,traits,action],i)=>{
   el('actor').classList.toggle('canteen',i===canteenIndex);
   el('actor').src=src;el('actor').alt=name;el('actor').classList.toggle('animal',animal);
   el('download').href=src;el('download').download=num(i)+'-ink.png';
-  el('profile').innerHTML='<small>'+num(i)+' · '+name+'</small><h2>'+person+'</h2><b>'+job+'</b><p>'+story+'</p><b>'+traits+'</b><p>'+action+'</p><p>Голос · '+voice+' — '+tone+'</p>';
+  el('profile').innerHTML='<small>'+num(i)+' · '+name+'</small><h2>'+person+'</h2><b>'+job+'</b><p>'+story+'</p><b>'+traits+'</b><p>'+action+'</p><p>'+(i===0?'Утверждённый голос · ':'Голос · ')+voice+' — '+tone+'</p>';
  };
  const play=document.createElement('button');play.className='play';play.textContent='▶ Голос';
  play.setAttribute('aria-label','Включить или остановить голос — '+person);

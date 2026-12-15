@@ -1,6 +1,7 @@
 """Build the 12 local audition clips from the original SpeechKit WAVs using FFmpeg."""
 
 import os
+import shutil
 import neighbor_voice
 from pathlib import Path
 import subprocess
@@ -54,6 +55,10 @@ def build(only=None):
         filename = f"{n:02}.wav"
         source = ROOT / filename
         if n == 1:
+            approved = ROOT / "zhanna/approved-v3.wav"
+            if approved.is_file():
+                shutil.copyfile(approved, dest / filename)
+                continue
             source = ROOT / "zhanna/v3.wav"
             chain = "highpass=f=70"
         if n == 3:
