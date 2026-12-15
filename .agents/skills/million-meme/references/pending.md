@@ -2,17 +2,17 @@
 
 [Instagram @d3vdlycode](https://www.instagram.com/d3vdlycode/reels/). 15.12.2026 в сетке считаны 150 уникальных ссылок. У 40 показано больше миллиона. Два ролика длиннее 25 секунд. Утренний будильник уже использован и исключён. Ещё одна ссылка взята из [архивного замера](../../../../docs/rank-memes.md). Счётчики округлены. Перед переносом в [базу](plays.md) проверь весь сценарий, включая финал.
 
-## Повторить просмотр целиком
+## Повторить просмотр со звуком
 
-| Reel | Просмотры | Замер | Длительность |
+| Reel | Просмотры | Замер | Длительность и оставшаяся проверка |
 |---|---|---|---|
-| [Dgzm5N6Bkyg](https://www.instagram.com/d3vdlycode/reel/Dgzm5N6Bkyg/) | 6,6 млн | 15.12 | ≈ 6,06 с |
+| [Dgzm5N6Bkyg](https://www.instagram.com/d3vdlycode/reel/Dgzm5N6Bkyg/) | 6,6 млн | 15.12 | ≈ 6,06 с. Финальный кадр и повтор проверены. Переслушать звук до конца. |
+| [Dgu53xohJUa](https://www.instagram.com/d3vdlycode/reel/Dgu53xohJUa/) | 7,6 млн | 15.12 | Около 15 с по шкале Chrome. Проверить звук и синхронные действия. |
 
 ## Проверить длительность и доступность
 
 | Reel | Просмотры | Замер |
 |---|---|---|
-| [Dgu53xohJUa](https://www.instagram.com/d3vdlycode/reel/Dgu53xohJUa/) | 7,6 млн | 15.12 |
 | [DgudWKQBhDf](https://www.instagram.com/d3vdlycode/reel/DgudWKQBhDf/) | 6,2 млн | 15.12 |
 | [DguO99thiwv](https://www.instagram.com/d3vdlycode/reel/DguO99thiwv/) | 2,5 млн | 15.12 |
 | [Dgr4i0bBobM](https://www.instagram.com/d3vdlycode/reel/Dgr4i0bBobM/) | 2,1 млн | 15.12 |
