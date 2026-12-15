@@ -10,7 +10,7 @@
 
 М-024 · [«Тот самый врач, к которому ждала запись полгода»](docs/meme-design/wait24.md) v1 для @cherdak_memov готов к просмотру на iMac. Ролик не опубликован.
 
-Новые ролики @ai.cherdak выпускаем [сначала в Instagram, сразу затем в TikTok](AGENTS.md#из-instagram-в-tiktok). Серия 18 v14 вышла в [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) в 09:34 по Уфе с доступом «Все».
+Новые ролики @ai.cherdak выпускаем [отложенно в Instagram и TikTok на одну дату и время по Уфе](AGENTS.md#отложенный-выпуск-мультфильмов). Серия 18 v14 вышла в [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) в 09:34 по Уфе с доступом «Все».
 
 В [реестре](STATUS-CARTOONS.md) одиннадцать публикаций TikTok @ai.cherdak.
 
