@@ -6,6 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| 20 | [Граница](docs/ep-20.md) | v11 | Опубликовано | 2026-12-15 17:31:45 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg-CLC0CthJ/) |
 | 19 | [Чёрные птицы](docs/ep-19.md) | v2 | Опубликовано | 2026-12-15 15:01:42 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9xAGqjOHY/) |
 | 18 | [С этой стороны](docs/ep-18.md) | v14 | Опубликовано | 2026-12-15 09:24 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9KWh4hXab/) |
 | 17 | [А можно я последняя?](docs/ep-17.md) | v23 | Опубликовано | 2026-12-15 01:44 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg8VxO4BMVE/) |
@@ -30,6 +31,7 @@
 
 | № | Версия | Выход по Уфе | Состояние | Ссылка |
 |---|---|---|---|---|
+| 20 | v11 | 2026-12-15 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719490862631161096) |
 | 19 | v2 | 2026-12-15 15:00 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719406398034971912) |
 | 18 | v14 | 2026-12-15 09:34 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) |
 | 17 | v23 | 2026-12-15 01:48 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719264458824060168) |
