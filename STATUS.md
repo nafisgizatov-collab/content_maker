@@ -4,6 +4,8 @@
 
 ## Текущий этап
 
+Серия 19 [«Чёрные птицы»](docs/ep-19.md) опубликована на обеих площадках. 15.12.2026 · @ai.cherdak · EP19-v2 · Уфа (UTC+5). [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719406398034971912) вышел в 15:00 с доступом «Все». [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/Dg9xAGqjOHY/) вышел в 15:01:42 с публичным доступом.
+
 15.12.2026 в 09:24 по Уфе серия 18 [«С этой стороны»](docs/ep-18.md) v14 вышла в Instagram @ai.cherdak. [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9KWh4hXab/)
 
 На Windows привязан [личный Telegram для черновиков](docs/telegram-previews.md). Новые полные сборки отправляются Нафису для отзыва. Публикация в соцсетях проходит отдельно.
@@ -391,6 +393,8 @@ TikTok · По решению от 14 декабря переносим муль
 | Ожидает проверки | Сборка полного выпуска из клипов и озвучки в Remotion и публикация на аккаунте проекта. |
 
 ## Журнал работы
+
+- 15.12.2026 · @ai.cherdak · EP19-v2 · Уфа (UTC+5). [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719406398034971912) вышел в 15:00 с доступом «Все». [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/Dg9xAGqjOHY/) вышел в 15:01:42 с публичным доступом. Ссылки и подписи проверены в обоих профилях. В TikTok Studio нет отметки о незавершённой проверке.
 
 - 15.12.2026 09:34 по Уфе · [Серия 18](docs/ep-18.md) v14 · [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) @ai.cherdak. Проверка завершена, доступ «Все». Бот отправил обе ссылки.
 
