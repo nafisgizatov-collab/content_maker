@@ -1,4 +1,0 @@
-interface:
-  display_name: "Мем на миллион"
-  short_description: "Сценарии для Чердака мемов по разборам Reels"
-  default_prompt: "Используй $million-meme и предложи один мем на миллион."
