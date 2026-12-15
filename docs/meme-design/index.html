@@ -185,7 +185,7 @@ const castData=[
   "Начальница отдела кадров",
   "После её «расскажите немного о себе» хочется сразу извиниться.",
   "julia",
-  "Холодная вежливость"
+  "Живая, с улыбкой. Сначала по-деловому, потом тише, как по секрету."
  ],
  [
   "Римма Павловна",
@@ -287,7 +287,7 @@ function playVoice(i,sequence=false){
  b.textContent='■ Стоп'; b.classList.add('playing');
  el('voiceStatus').textContent=num(i)+' · '+castData[i][0];
  if(all)el('playAll').textContent='■ Остановить';
- player.src='../../output/audio/meme-cast-v1/preview/'+num(i)+'.wav'+(i===2?'?v=strict-3':'');
+ player.src='../../output/audio/meme-cast-v1/preview/'+num(i)+'.wav'+(i===0?'?v=zhanna-2':i===2?'?v=strict-3':'');
  player.onended=()=>{if(serial!==id)return;if(all&&i+1<roles.length)playVoice(i+1,true);else stopVoice()};
  player.play().catch(()=>{if(serial===id)stopVoice('Не удалось открыть WAV на iMac')});
 }
@@ -299,6 +299,7 @@ roles.forEach(([name,animal,traits,action],i)=>{
  const src=portraits+num(i)+'.png';
  const [person,job,story,voice,tone]=castData[i];
  const card=document.createElement('div');card.className='castCard';
+ if(i===0)card.id='zhanna';
  const btn=document.createElement('button');btn.className='pick';
  btn.innerHTML='<small>'+num(i)+'</small><img alt="" src="'+src+'"><strong>'+person+'</strong><span>'+job+'</span>';
  btn.onclick=()=>{
@@ -333,6 +334,11 @@ function tryCanteen(){
 }
 window.addEventListener('hashchange',tryCanteen);
 tryCanteen();
+function selectZhanna(){
+ if(location.hash==='#zhanna')el('cast').children[0].querySelector('.pick').click();
+}
+window.addEventListener('hashchange',selectZhanna);
+selectZhanna();
 function checkLines(){
  const count=id=>Math.round(el(id).getBoundingClientRect().height/parseFloat(getComputedStyle(el(id)).lineHeight));
  const hints=[];

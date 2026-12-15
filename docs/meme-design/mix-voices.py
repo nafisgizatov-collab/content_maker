@@ -53,6 +53,9 @@ def build(only=None):
             chain = "[0:a]" + chain + PURR
         filename = f"{n:02}.wav"
         source = ROOT / filename
+        if n == 1:
+            source = ROOT / "zhanna/v2.wav"
+            chain = "highpass=f=70"
         if n == 3:
             source = ROOT / "03-strict-processed.wav"
             neighbor_voice.render(ROOT / "03-strict.wav", source)
