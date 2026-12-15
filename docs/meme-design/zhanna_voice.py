@@ -1,4 +1,4 @@
-"""Жанна, проба 2. Время акцентов задано в секундах чистой записи 01."""
+"""Жанна, проба 3. Время акцентов задано в секундах чистой записи 01."""
 from pathlib import Path
 import numpy as np
 import parselmouth as pm
@@ -22,7 +22,7 @@ def render():
     for t, f in zip(pitch.xs(), pitch.selected_array['frequency']):
         if f == 0:
             continue
-        semitones = (-1.20 + 1.65*bell(t,.94,.085) - .8*bell(t,1.58,.11)
+        semitones = (-3.20 + 1.65*bell(t,.94,.085) - .8*bell(t,1.58,.11)
                      + 4.4*bell(t,2.115,.046) - 1.6*bell(t,2.225,.05)
                      - .9*bell(t,2.64,.085) + 1.1*bell(t,3.28,.095)
                      - 1.3*bell(t,4.14,.085) + 2.4*bell(t,4.43,.081)
@@ -58,7 +58,7 @@ def render():
     confidence = stretch(3.88,6.12,[(4.09,.98),(4.31,1.03),(4.42,1.32),
                                     (4.60,1.05),(4.83,1),(5.16,1.16),(5.41,1.05),(5.96,.97)])
     result = np.concatenate([intro,surprise,question,confidence])
-    pm.Sound(.87*result/np.max(np.abs(result)),sr).save(str(ROOT/"v2.wav"),'WAV')
+    pm.Sound(.87*result/np.max(np.abs(result)),sr).save(str(ROOT/"v3.wav"),'WAV')
 
 
 if __name__ == '__main__':

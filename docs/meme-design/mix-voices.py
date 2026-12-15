@@ -54,7 +54,7 @@ def build(only=None):
         filename = f"{n:02}.wav"
         source = ROOT / filename
         if n == 1:
-            source = ROOT / "zhanna/v2.wav"
+            source = ROOT / "zhanna/v3.wav"
             chain = "highpass=f=70"
         if n == 3:
             source = ROOT / "03-strict-processed.wav"
