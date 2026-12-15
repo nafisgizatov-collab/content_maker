@@ -73,6 +73,7 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 .castCard .play:hover,.castCard .play.playing{background:#744A41}
 .castCard strong{padding-bottom:3px;overflow-wrap:anywhere;max-width:100%}
 #profile p{margin:5px 0 10px}
+#actor.canteen{bottom:12%;width:92%;left:4%}
 #actor.animal{bottom:8%;width:64%;left:18%}
 #playAll{background:#253C49;color:#fff4e9;border:0;padding:9px 14px}
 #voiceStatus{font-size:14px}
@@ -82,12 +83,16 @@ i{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid
 <header><b>Мемодел</b><a href="#covers">Обложки · 5 шрифтов</a><span>@cherdak_memov &nbsp; / &nbsp; версия 0.6</span></header>
 <div class="layout"><section>
 <h1>Вселенная мемов</h1>
-<p>Девять соседей, пёс, кот и ворона. Выбери портрет или нажми ▶, чтобы послушать голос. <a id="try" href="#frame">Примерить надпись</a></p>
-<div class="row"><h2>Постоянный состав</h2><strong>12 актёров · 2D</strong></div>
-<div class="row" style="margin-bottom:14px"><button id="playAll">▶ Все 12 голосов</button><span id="voiceStatus" role="status">Голосовые пробы · SpeechKit</span></div>
+<p>Девять соседей, пёс, кот и ворона. <a href="#canteen">№ 16 · Завстоловой</a> с пробой голоса. Выбери портрет или нажми ▶, чтобы послушать голос. <a id="try" href="#frame">Примерить надпись</a></p>
+<div class="row"><h2>Постоянный состав</h2><strong>12 актёров и эскиз № 16</strong></div>
+<div class="row" style="margin-bottom:14px"><button id="playAll">▶ Все 13 голосов</button><span id="voiceStatus" role="status">Голосовые пробы · SpeechKit</span></div>
 <audio id="voice" preload="none"></audio>
 <div id="cast"></div>
 <div id="profile" aria-live="polite"></div>
+<details id="canteen"><summary>16 · Завстоловой</summary>
+<p>«Это я ещё молчу. А вы уже обиделись?»</p>
+<button type="button" onclick="playVoice(canteenIndex)">▶ Проба голоса</button>
+<a href="../../output/imagegen/meme-ink-v2/16.png"><img style="display:block;width:70%;margin:auto" src="../../output/imagegen/meme-ink-v2/16.png" alt="Бабушка в халате с ромашками, руки скрещены"></a></details>
 <details><summary>Во дворе · Домофон в шесть утра</summary><p>В шесть утра Галя изображает домофон. Шлагбаум прячется за Костика. Тот решает, что ему открыли, и дёргает запертую дверь. Лера после ночной смены идёт к трубке. Когда возвращается, Батон уже спит на её подушке. На следующий день в 5:59 кот сидит у окна и ждёт, когда Галя откроет клюв.</p></details>
 <h2>Палитра мемов</h2>
 <p>Ориентир — Роберт Саакянц. Узкие глаза, скупая мимика, широкие плечи. Тонкая линия на лице, густая кисть в складках одежды.</p>
@@ -260,12 +265,15 @@ const castData=[
   "Высокий дребезжащий голос"
  ]
 ];
-const num=i=>String(i+1).padStart(2,'0');
+const canteenIndex=roles.length;
+roles.push(['Недовольная',false,'Седой пучок на двух шпильках, бордовый воротник, халат в ромашках.','Молча переводит взгляд на соседа. Медленно поднимает одну бровь. Руки остаются скрещёнными.']);
+castData.push(['Завстоловой','Бывшая заведующая школьной столовой','На пенсии уже восемь лет. Двор до сих пор спрашивает у неё, можно ли взять хлеб.','omazh','Проба · чуть ниже голоса первой бабушки, с короткими срывами']);
+const num=i=>i===canteenIndex?'16':String(i+1).padStart(2,'0');
 const player=el('voice');
 let current=-1,all=false,serial=0;
 function stopVoice(message='Голосовые пробы · SpeechKit'){
  serial++;player.pause();current=-1;all=false;
- el('playAll').textContent='▶ Все 12 голосов';
+ el('playAll').textContent='▶ Все 13 голосов';
  el('voiceStatus').textContent=message;
  document.querySelectorAll('.play.playing').forEach(b=>{b.textContent='▶ Голос';b.classList.remove('playing')});
 }
@@ -296,6 +304,7 @@ roles.forEach(([name,animal,traits,action],i)=>{
  btn.onclick=()=>{
   if(current!==i&&current!==-1)stopVoice();
   for(const item of el('cast').querySelectorAll('.pick'))item.setAttribute('aria-pressed',String(item===btn));
+  el('actor').classList.toggle('canteen',i===canteenIndex);
   el('actor').src=src;el('actor').alt=name;el('actor').classList.toggle('animal',animal);
   el('download').href=src;el('download').download=num(i)+'-ink.png';
   el('profile').innerHTML='<small>'+num(i)+' · '+name+'</small><h2>'+person+'</h2><b>'+job+'</b><p>'+story+'</p><b>'+traits+'</b><p>'+action+'</p><p>Голос · '+voice+' — '+tone+'</p>';
@@ -310,6 +319,20 @@ el('cast').children[index].querySelector('.pick').click();
 showCast(4);
 el('locationSelect').onchange=()=>el('room').src=scenes+el('locationSelect').value;
 el('locationSelect').onchange();
+function tryCanteen(){
+ if(location.hash!=='#canteen')return;
+ el('canteen').open=true;
+ showCast(canteenIndex);
+ el('locationSelect').value='hall/room.png';
+ el('locationSelect').onchange();
+ if(el('caption').value===el('caption').defaultValue && el('speech').value===el('speech').defaultValue){
+  el('caption').value='Когда в подъезде\nслишком тихо';
+  el('speech').value='Это я ещё молчу.';
+  updateLabels();
+ }
+}
+window.addEventListener('hashchange',tryCanteen);
+tryCanteen();
 function checkLines(){
  const count=id=>Math.round(el(id).getBoundingClientRect().height/parseFloat(getComputedStyle(el(id)).lineHeight));
  const hints=[];
