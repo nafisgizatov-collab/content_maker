@@ -10,9 +10,9 @@
 
 М-024 · [«Тот самый врач, к которому ждала запись полгода»](docs/meme-design/wait24.md) v1 для @cherdak_memov готов к просмотру на iMac. Ролик не опубликован.
 
-Новые ролики @ai.cherdak выпускаем [сначала в Instagram, сразу затем в TikTok](AGENTS.md#из-instagram-в-tiktok). Ближайший шаг — проверить обе ссылки при следующем выпуске.
+Новые ролики @ai.cherdak выпускаем [сначала в Instagram, сразу затем в TikTok](AGENTS.md#из-instagram-в-tiktok). Серия 18 v14 вышла в [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) в 09:34 по Уфе с доступом «Все».
 
-В [реестре](STATUS-CARTOONS.md) десять публикаций TikTok @ai.cherdak.
+В [реестре](STATUS-CARTOONS.md) одиннадцать публикаций TikTok @ai.cherdak.
 
 М-023 · [«Мамин сленг, который никто не понимает»](docs/meme-design/slang23.md) v1 для @cherdak_memov готов к просмотру на iMac. Ролик не опубликован.
 
@@ -391,6 +391,8 @@ TikTok · По решению от 14 декабря переносим муль
 | Ожидает проверки | Сборка полного выпуска из клипов и озвучки в Remotion и публикация на аккаунте проекта. |
 
 ## Журнал работы
+
+- 15.12.2026 09:34 по Уфе · [Серия 18](docs/ep-18.md) v14 · [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719384617098185985) @ai.cherdak. Проверка завершена, доступ «Все». Бот отправил обе ссылки.
 
 - 15.12.2026 в 09:24 по Уфе серия 18 [«С этой стороны»](docs/ep-18.md) v14 вышла в Instagram @ai.cherdak. [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9KWh4hXab/) Открыли ролик из профиля и сверили подпись, обложку и оригинальный звук.
 
