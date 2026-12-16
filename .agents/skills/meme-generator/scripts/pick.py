@@ -33,7 +33,7 @@ def catalogue():
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Сценарии для @cherdak_memov")
+    parser = argparse.ArgumentParser(description="Сценарии для TikTok @appleuser22366980")
     parser.add_argument("--topic", choices=SHELVES.values())
     parser.add_argument("--id", type=str.upper)
     parser.add_argument("--actor", choices=[f"{i:02}" for i in range(1, len(ACTORS)+1)])

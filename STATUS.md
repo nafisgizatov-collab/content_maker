@@ -1,12 +1,14 @@
 # На какой стадии сериал
 
-**Статусы выпусков** · [Мультфильмы @ai.cherdak](STATUS-CARTOONS.md) · [Мемы @cherdak_memov](STATUS-MEMES.md)
+**Статусы выпусков** · [Мультфильмы @ai.cherdak](STATUS-CARTOONS.md) · [Мемы TikTok @appleuser22366980](STATUS-MEMES.md)
 
 ## Текущий этап
 
+**Мемы · 16.12.2026.** Рабочая площадка — [TikTok @appleuser22366980](https://www.tiktok.com/@appleuser22366980) (Cherdak_memov). [Выпускающий](.agents/skills/memodel/references/publisher.md) работает через TikTok Studio, [аналитик](.agents/skills/memodel/references/analyst.md) через Windsor TikTok Organic. Старые согласования и расписание Instagram не действуют для TikTok. Далее — подготовка следующего мема по поручению автора.
+
 15 декабря 2026 года в @cherdak_memov вышли М-031 [«Брызнет?»](https://www.instagram.com/cherdak_memov/reel/Dg-l68ktquh/) в 22:44 и М-033 [«Что я выпила?»](https://www.instagram.com/cherdak_memov/reel/Dg-mNUXNXpl/) в 22:48 по Уфе. [Реестр](STATUS-MEMES.md). Далее — замеры отклика.
 
-Мемы · [Жанна Аркадьевна № 01](docs/meme-design/index.html#zhanna). Закреплён более низкий голос № 3. Для всех следующих Reels знак с вороной ставим сбоку ближе к середине высоты.
+Мемы · [Жанна Аркадьевна № 01](docs/meme-design/index.html#zhanna). Закреплён более низкий голос № 3. Для следующих роликов TikTok знак с вороной ставим сбоку ближе к середине высоты.
 
 Серия 20 [«Граница»](docs/ep-20.md) опубликована на обеих площадках. 15.12.2026 · @ai.cherdak · EP20-v11 · Уфа (UTC+5). [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719490862631161096) вышел в 17:30 с доступом «Все». [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/Dg-CLC0CthJ/) вышел в 17:31:45 с публичным доступом.
 
@@ -14,7 +16,7 @@
 
 Мемы · [№ 16 · Завстоловой](docs/meme-design/README.md#16--завстоловой). В примерочной доступны рисунок второй бабушки и проба голоса чуть ниже голоса № 15.
 
-[Выпускающий мемы](.agents/skills/memodel/references/publisher.md#водяной-знак-для-cherdak_memov) добавляет водяной знак @cherdak_memov на копию каждого нового Reels. Закреплён № 02 с вороной. Положение подбирается для каждого ролика по движению героев и расположению титров.
+[Выпускающий мемы](.agents/skills/memodel/references/publisher.md#водяной-знак-tiktok) ставит знак № 02 с вороной и @appleuser22366980 сбоку около середины высоты, в стороне от действия и титров.
 
 Серия 19 [«Чёрные птицы»](docs/ep-19.md) опубликована на обеих площадках. 15.12.2026 · @ai.cherdak · EP19-v2 · Уфа (UTC+5). [TikTok](https://www.tiktok.com/@ai.cherdak/video/7719406398034971912) вышел в 15:00 с доступом «Все». [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/Dg9xAGqjOHY/) вышел в 15:01:42 с публичным доступом.
 
@@ -171,6 +173,8 @@ TikTok · По решению от 14 декабря переносим муль
 Для мемов отобрана [вторая десятка Reels](docs/second-reels.md). [Монтаж десяти роликов](docs/memes-b.md) завершён. Далее — просмотр автором.
 
 ## Решения
+
+- **Одобрено** · 16 декабря 2026 года. Автор перенесла задачи команды мемов с Instagram на TikTok @appleuser22366980. Ответы на комментарии оставила за собой.
 
 - **Одобрено** · 15 декабря 2026 года. Автор согласовала выпуск М-031 и М-033 подряд в Instagram с оригинальным звуком, обложками и подписями.
 
@@ -1045,3 +1049,5 @@ Instagram подтвердил [публикацию](https://www.instagram.com/
 
 - 15 декабря 2026 года, 22:44 по Уфе · М-031 · [«Брызнет?»](https://www.instagram.com/cherdak_memov/reel/Dg-l68ktquh/) · v1. Публикация в @cherdak_memov подтверждена. Проверены обложка, подпись и ссылка. Далее — замеры через 24, 72 и 168 часов.
 - 15 декабря 2026 года, 22:48 по Уфе · М-033 · [«Что я выпила?»](https://www.instagram.com/cherdak_memov/reel/Dg-mNUXNXpl/) · v1. Публикация в @cherdak_memov подтверждена. Проверены обложка, подпись и ссылка. Далее — замеры через 24, 72 и 168 часов.
+
+- 16 декабря 2026 года · [Мемодел](.agents/skills/memodel/SKILL.md). Обновлены роли, [примерочная](docs/meme-design/index.html) и [реестр](STATUS-MEMES.md) для TikTok. Проверен доступ к статистике профиля. Следующий шаг — сверить активный @ник в TikTok Studio перед первым выпуском.
