@@ -4,7 +4,7 @@
 
 ## Текущий этап
 
-**Мемы · 16.12.2026.** Рабочая площадка — [TikTok @cherdak_mem](https://www.tiktok.com/@cherdak_mem) (Cherdak_memov). [Выпускающий](.agents/skills/memodel/references/publisher.md) работает через TikTok Studio, [аналитик](.agents/skills/memodel/references/analyst.md) через Windsor TikTok Organic. Старые согласования и расписание Instagram не действуют для TikTok. Далее — подготовка следующего мема по поручению автора.
+**Мемы · 16.12.2026.** Рабочая площадка — [TikTok @cherdak_mem](https://www.tiktok.com/@cherdak_mem) (Cherdak_memov). [Выпускающий](.agents/skills/memodel/references/publisher.md) работает через TikTok Studio, [аналитик](.agents/skills/memodel/references/analyst.md) через Windsor TikTok Organic. Старые согласования и расписание Instagram не действуют для TikTok. 16 декабря в 16:34, 16:35 и 16:37 по Уфе вышли [М-002, М-003 и М-004](STATUS-MEMES.md#tiktok-с-16-декабря-2026-года) без водяного знака. Далее — оценить просмотры через 24, 72 и 168 часов.
 
 15 декабря 2026 года в @cherdak_memov вышли М-031 [«Брызнет?»](https://www.instagram.com/cherdak_memov/reel/Dg-l68ktquh/) в 22:44 и М-033 [«Что я выпила?»](https://www.instagram.com/cherdak_memov/reel/Dg-mNUXNXpl/) в 22:48 по Уфе. [Реестр](STATUS-MEMES.md). Далее — замеры отклика.
 
@@ -173,6 +173,8 @@ TikTok · По решению от 14 декабря переносим муль
 Для мемов отобрана [вторая десятка Reels](docs/second-reels.md). [Монтаж десяти роликов](docs/memes-b.md) завершён. Далее — просмотр автором.
 
 ## Решения
+
+- **Одобрено автором** · 16.12.2026. Приоритет описаний мемов в TikTok — рост просмотров. [Выпускающий](.agents/skills/memodel/references/publisher.md) начинает с узнаваемой ситуации и оставляет развязку для видео.
 
 - **Одобрено автором** · 16 декабря 2026 года. Для TikTok обязательна [редакционная проверка](.agents/skills/memodel/references/publisher.md#редакционная-проверка-tiktok). Прежнее правило о знаке № 02 приостановлено до нового указания. Ворона остаётся аватаром.
 
@@ -1057,3 +1059,8 @@ Instagram подтвердил [публикацию](https://www.instagram.com/
 - 16 декабря 2026 года · По тому же подключению Windsor и в редакторе TikTok подтверждён новый ник [@cherdak_mem](https://www.tiktok.com/@cherdak_mem). Обновлены роли и водяной знак. Имя профиля Cherdak_memov сохранилось.
 
 - 16 декабря 2026 года · Обновлены [правила выпуска](.agents/skills/memodel/references/publisher.md) и [дизайн-система](docs/meme-design/README.md#обложка-и-описание). Следующий комплект TikTok проверить на нежелательные темы и мат, сверить чистую копию без водяного знака перед отправкой.
+
+- 16.12.2026 16:34 по Уфе · М-002 · [Сел и поехал](https://www.tiktok.com/@cherdak_mem/video/7719863802803555592) · sel-i-poehal/v2 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
+- 16.12.2026 16:35 по Уфе · М-003 · [Всё слышно](https://www.tiktok.com/@cherdak_mem/video/7719864184510467335) · walls/v3 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
+- 16.12.2026 16:37 по Уфе · М-004 · [Ковёр во дворе](https://www.tiktok.com/@cherdak_mem/video/7719864544130092306) · rug/v1 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
+- 16.12.2026 · В третьей подписи использован вопрос о соседе с ковром. Проверить отклик в одинаковом возрасте роликов.

@@ -10,6 +10,9 @@
 
 | № | Мем и карточка | Версия | Состояние | Выход в TikTok по Уфе | Ссылка |
 |---|---|---|---|---|---|
+| М-004 | [Ковёр во дворе](docs/meme-design/rug.md) | rug/v1 | Опубликован | 2026-12-16 16:37 | [TikTok](https://www.tiktok.com/@cherdak_mem/video/7719864544130092306) |
+| М-003 | [Всё слышно](docs/meme-design/walls.md) | walls/v3 | Опубликован | 2026-12-16 16:35 | [TikTok](https://www.tiktok.com/@cherdak_mem/video/7719864184510467335) |
+| М-002 | [Сел и поехал](docs/meme-design/garage.md) | sel-i-poehal/v2 | Опубликован | 2026-12-16 16:34 | [TikTok](https://www.tiktok.com/@cherdak_mem/video/7719863802803555592) |
 
 ## Архив Instagram · @cherdak_memov
 
@@ -68,3 +71,7 @@
 
 - 15 декабря 2026 года, 22:44 по Уфе · М-031 · [«Брызнет?»](https://www.instagram.com/cherdak_memov/reel/Dg-l68ktquh/) · v1. Публикация в @cherdak_memov подтверждена. Проверены обложка, подпись и ссылка. Далее — замеры через 24, 72 и 168 часов.
 - 15 декабря 2026 года, 22:48 по Уфе · М-033 · [«Что я выпила?»](https://www.instagram.com/cherdak_memov/reel/Dg-mNUXNXpl/) · v1. Публикация в @cherdak_memov подтверждена. Проверены обложка, подпись и ссылка. Далее — замеры через 24, 72 и 168 часов.
+
+- 16.12.2026 16:34 по Уфе · М-002 · [Сел и поехал](https://www.tiktok.com/@cherdak_mem/video/7719863802803555592) · sel-i-poehal/v2 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
+- 16.12.2026 16:35 по Уфе · М-003 · [Всё слышно](https://www.tiktok.com/@cherdak_mem/video/7719864184510467335) · walls/v3 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
+- 16.12.2026 16:37 по Уфе · М-004 · [Ковёр во дворе](https://www.tiktok.com/@cherdak_mem/video/7719864544130092306) · rug/v1 · TikTok @cherdak_mem. Доступ «Все». Ссылка и подпись подтверждены в Studio.
