@@ -6,6 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| 26 | [Ты ещё играешь?](docs/ep-26.md) | v5 | Опубликовано | 2026-12-22 17:31:14 | [Reels](https://www.instagram.com/reel/DhQDsU3Dzc1/) |
 | 20 | [Граница](docs/ep-20.md) | v11 | Опубликовано | 2026-12-15 17:31:45 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg-CLC0CthJ/) |
 | 19 | [Чёрные птицы](docs/ep-19.md) | v2 | Опубликовано | 2026-12-15 15:01:42 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9xAGqjOHY/) |
 | 18 | [С этой стороны](docs/ep-18.md) | v14 | Опубликовано | 2026-12-15 09:24 | [Reels](https://www.instagram.com/ai.cherdak/reel/Dg9KWh4hXab/) |
