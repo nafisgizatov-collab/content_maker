@@ -428,6 +428,7 @@ TikTok · По решению от 14 декабря переносим муль
 
 ## Журнал работы
 
+- 24.12.2026 · @ai.cherdak · EP28-v2 · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/reel/DhVNQ-bkfpK/) вышел в 17:31:06. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721876078939163912) вышел в 17:30 с доступом «Все».
 - 23.12.2026 · @ai.cherdak · EP27-v3 · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/reel/DhSogDkGUnC/) вышел в 17:31:23. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721850871268592902) вышел в 17:30 с доступом «Все».
 
 - 22.12.2026 · @ai.cherdak · EP26-v5 · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/reel/DhQDsU3Dzc1/) вышел в 17:31:14. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721878867031379218) вышел в 17:30 с доступом «Все».
