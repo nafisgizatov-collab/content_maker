@@ -31,7 +31,8 @@ def metrics(row, skip_percent=False):
     return dict(views=number(row, "media_views"), reach=reach, skip_pct=skip,
                 watch_s=seconds, watch_pct=ratio(seconds, number(row, "duration_s"), 100),
                 shares_per_1000=ratio(number(row, "media_shares"), reach, 1000),
-                saves_per_1000=ratio(number(row, "media_saved"), reach, 1000))
+                saves_per_1000=ratio(number(row, "media_saved"), reach, 1000),
+                follows_per_1000=ratio(number(row, "media_follows"), reach, 1000))
 
 
 def compare(rows, skip_percent=False):
@@ -60,6 +61,7 @@ def compare(rows, skip_percent=False):
                      if other != key and r[name] is not None]
             result[key][name] = dict(value=value, n=len(peers),
                                      median=median(peers) if peers else None)
+        result[key]["views_multiple"] = ratio(values["views"], result[key]["views"]["median"], 1)
     return result
 
 
