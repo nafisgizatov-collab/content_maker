@@ -6,6 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| 30 | [Я сейчас вернусь!](docs/ep-30.md) | v4 | Опубликовано | 2026-12-26 17:31 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhaW6fCk8U5/) |
 | 29 | [Передай ей](docs/ep-29.md) | v4 | Опубликовано | 2026-12-25 17:31:37 | [Reels](https://www.instagram.com/reel/DhXyHcbE5nn/) |
 | 28 | [Почерк](docs/ep-28.md) | v2 | Опубликовано | 2026-12-24 17:31:06 | [Reels](https://www.instagram.com/reel/DhVNQ-bkfpK/) |
 | 27 | [А у вас так можно?!](docs/ep-27.md) | v3 | Опубликовано | 2026-12-23 17:31:23 | [Reels](https://www.instagram.com/reel/DhSogDkGUnC/) |
@@ -35,6 +36,7 @@
 
 | № | Версия | Выход по Уфе | Состояние | Ссылка |
 |---|---|---|---|---|
+| 30 | v4 | 2026-12-26 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722319515559988487) |
 | 29 | v4 | 2026-12-25 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722208983666281735) |
 | 28 | v2 | 2026-12-24 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721876078939163912) |
 | 27 | v3 | 2026-12-23 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721850871268592902) |
