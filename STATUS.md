@@ -428,6 +428,7 @@ TikTok · По решению от 14 декабря переносим муль
 
 ## Журнал работы
 
+- 29.12.2026 · @ai.cherdak · [EP34-v2 «Подвинься!»](docs/ep-34.md) вышла в 17:30 по Уфе (UTC+5) в [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhiFMhJDJwk/) и [TikTok](https://www.tiktok.com/@ai.cherdak/video/7723346445650136327) с доступом «Все».
 - 26.12.2026 · @ai.cherdak · [EP30-v4 «Я сейчас вернусь!»](docs/ep-30.md) · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhaW6fCk8U5/) вышел в 17:31. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722319515559988487) вышел в 17:30 с доступом «Все».
 - 25.12.2026 · @ai.cherdak · [EP29-v4 «Передай ей»](docs/ep-29.md) · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/reel/DhXyHcbE5nn/) вышел в 17:31:37. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722208983666281735) вышел в 17:30 с доступом «Все».
 - 24.12.2026 · @ai.cherdak · EP28-v2 · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/reel/DhVNQ-bkfpK/) вышел в 17:31:06. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7721876078939163912) вышел в 17:30 с доступом «Все».
