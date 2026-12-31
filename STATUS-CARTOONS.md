@@ -6,6 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| 36 | [Ты меня разбудишь?](docs/ep-36.md) | v7 | Опубликовано | 2026-12-31 17:31:43 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhnO5D7E2MI/) |
 | 34 | [Подвинься!](docs/ep-34.md) | v2 | Опубликовано | 2026-12-29 17:30 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhiFMhJDJwk/) |
 | 30 | [Я сейчас вернусь!](docs/ep-30.md) | v4 | Опубликовано | 2026-12-26 17:31 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhaW6fCk8U5/) |
 | 29 | [Передай ей](docs/ep-29.md) | v4 | Опубликовано | 2026-12-25 17:31:37 | [Reels](https://www.instagram.com/reel/DhXyHcbE5nn/) |
