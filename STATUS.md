@@ -428,6 +428,7 @@ TikTok · По решению от 14 декабря переносим муль
 
 ## Журнал работы
 
+- 01.01.2027 · @ai.cherdak · [EP37-v8 «А я к тебе!»](docs/ep-37.md) · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhpzmgcnO8G/) вышел в 17:30:58. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7725559086439238920) вышел в 17:30 с доступом «Все».
 - 31.12.2026 · @ai.cherdak · [EP36-v7 «Ты меня разбудишь?»](docs/ep-36.md) · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhnO5D7E2MI/) вышел в 17:31:43. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7723385998796655878) вышел в 17:30 с доступом «Все».
 - 29.12.2026 · @ai.cherdak · [EP34-v2 «Подвинься!»](docs/ep-34.md) вышла в 17:30 по Уфе (UTC+5) в [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhiFMhJDJwk/) и [TikTok](https://www.tiktok.com/@ai.cherdak/video/7723346445650136327) с доступом «Все».
 - 26.12.2026 · @ai.cherdak · [EP30-v4 «Я сейчас вернусь!»](docs/ep-30.md) · Уфа (UTC+5). [Instagram Reels](https://www.instagram.com/ai.cherdak/reel/DhaW6fCk8U5/) вышел в 17:31. [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722319515559988487) вышел в 17:30 с доступом «Все».

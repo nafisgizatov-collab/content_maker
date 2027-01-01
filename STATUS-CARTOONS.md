@@ -6,6 +6,7 @@
 
 | № | Серия и карточка | Версия | Состояние | Выход в Instagram | Ссылка |
 |---|---|---|---|---|---|
+| 37 | [А я к тебе!](docs/ep-37.md) | v8 | Опубликовано | 2027-01-01 17:30:58 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhpzmgcnO8G/) |
 | 36 | [Ты меня разбудишь?](docs/ep-36.md) | v7 | Опубликовано | 2026-12-31 17:31:43 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhnO5D7E2MI/) |
 | 34 | [Подвинься!](docs/ep-34.md) | v2 | Опубликовано | 2026-12-29 17:30 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhiFMhJDJwk/) |
 | 30 | [Я сейчас вернусь!](docs/ep-30.md) | v4 | Опубликовано | 2026-12-26 17:31 | [Reels](https://www.instagram.com/ai.cherdak/reel/DhaW6fCk8U5/) |
@@ -38,6 +39,7 @@
 
 | № | Версия | Выход по Уфе | Состояние | Ссылка |
 |---|---|---|---|---|
+| 37 | v8 | 2027-01-01 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7725559086439238920) |
 | 36 | v7 | 2026-12-31 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7723385998796655878) |
 | 34 | v2 | 2026-12-29 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7723346445650136327) |
 | 30 | v4 | 2026-12-26 17:30 | Опубликовано · Все | [TikTok](https://www.tiktok.com/@ai.cherdak/video/7722319515559988487) |
